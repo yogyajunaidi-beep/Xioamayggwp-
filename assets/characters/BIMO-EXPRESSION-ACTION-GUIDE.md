@@ -68,8 +68,50 @@ This sequence is a reusable behavior proposal, not a mandatory beat in every epi
 - Do not introduce new permanent accessories or alter the design without user approval.
 - This guide supplements, and never overrides, the approved Bimo Character Bible.
 
-## G. Asset status
+## G. Signature movement system — approved direction
+**User decision (2026-12-16):** Combine all three movement styles contextually according to the story. Do not force every signature movement into every scene.
+
+### 1. Miscalculation comedy
+Use when Bimo calculates, estimates, analyzes, or confidently predicts an outcome:
+1. Walks confidently.
+2. Checks or calculates using the display.
+3. Notices the result is wrong.
+4. Reacts with widened eyes and an awkward pause.
+5. Nearly falls or wobbles (gentle, non-injurious comedy).
+6. Regains balance.
+7. Finishes with a proud but slightly embarrassed smile.
+
+### 2. New-idea discovery
+Use when Bimo searches for a solution, solves a problem, or invents something:
+1. Notices the problem.
+2. Tilts head and thinks.
+3. Curiosity builds; eyes brighten.
+4. Idea moment: joyful expression and optional lightbulb cue.
+5. Points toward the plan.
+6. Presents the result or newly built gadget.
+
+### 3. Playful robot action
+Use during travel, transitions, greetings, or light comic beats:
+1. Starts with a slightly stiff robot walk.
+2. Takes short rhythmic steps.
+3. Adds a small springy hop when appropriate.
+4. Lands and makes a tiny controlled wobble.
+5. Ends with a cheerful wave.
+
+### Selection rules
+- Choose the movement family that serves the scene's immediate story purpose.
+- Combine two families only when the transition is motivated (e.g., robot walk → notices a problem → idea discovery).
+- Keep beats concise; do not make the character perform a long routine without story purpose.
+- Preserve readable anticipation, action, and settle; keep motion fluid and easy to understand.
+- Keep all comedy gentle and child-friendly.
+
+## H. Asset status
 - Character Bible text: approved and archived in GitHub.
 - Expression/action visual sheet: generated and stored in Dropbox.
 - GitHub binary image upload: pending; do not claim it is in GitHub until verified.
 - This written guide is a production reference draft pending the user's review.
+
+
+### Visual v2 reference
+- `bimo-signature-movement-guide-v2.png` — stored in Dropbox at `/Milo Stickman Stories/Assets/characters/`.
+- GitHub binary upload remains pending; the written movement system above records the approved direction.
