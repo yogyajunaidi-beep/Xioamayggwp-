@@ -186,11 +186,9 @@ scene.eevee.taa_render_samples=16
 scene.render.resolution_x=540
 scene.render.resolution_y=960
 scene.render.resolution_percentage=100
-scene.render.image_settings.file_format='FFMPEG'
-scene.render.ffmpeg.format='MPEG4'
-scene.render.ffmpeg.codec='H264'
-scene.render.ffmpeg.constant_rate_factor='MEDIUM'
-scene.render.filepath=os.path.abspath("milo_episode001_preview")
+scene.render.image_settings.file_format='PNG'
+os.makedirs('frames', exist_ok=True)
+scene.render.filepath=os.path.abspath(os.path.join('frames', 'frame_'))
 scene.world.color=(0.055,0.055,0.065)
 scene.render.film_transparent=False
 
