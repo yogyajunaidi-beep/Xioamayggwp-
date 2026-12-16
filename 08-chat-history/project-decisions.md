@@ -96,3 +96,11 @@ This file records project-relevant decisions and milestones, not a verbatim expo
 - Idea Engine 3.0 editorial score: 92/100 (hook 14, curiosity/comprehension 14, comedy/emotion 14, payoff 14, originality 13, global readability 10, feasibility 8, series potential 5). This is a creative estimate, not a performance forecast.
 - Status remains storyboard / pre-production. It is not produced or published.
 - Next: create the second-Milo visual reference, generate shot assets, assemble a rough cut, and check continuity before release.
+
+
+## 2026-12-16 — Milo / Milo Kedua visual reference generated
+- User approved proceeding with the second-Milo visual reference for N13.
+- Generated a character reference board with front/side/back views, expression variations, and the glass-partition reveal composition.
+- Continuity rule: both Milos are identical in design, proportions, and colors; distinguish them only through position, expression, and movement timing. Preserve the canonical Milo identity and three hair tufts.
+- The generated board is available in the conversation; its binary copy has not been committed to GitHub.
+- Next: generate the seven shot assets with the same character reference, assemble a rough cut, and inspect character continuity.
