@@ -333,3 +333,69 @@ Scores are internal editorial estimates using the Idea Engine 3.0 rubric. Before
 - Competitor database: initial snapshot complete.
 - New batch: 30 concepts proposed; not produced or published.
 - Next step: select one concept for five-hook testing and storyboard, then build a small first test batch.
+
+
+---
+
+# N13 — The Mirror's Delay (Storyboard v1)
+
+**Date:** 2026-12-16  
+**Status:** Storyboard / pre-production; not produced or published  
+**Editorial score:** 92/100
+
+## Concept
+Milo notices that the figure in a large glass panel does not match his movements. He tests it, the mismatch escalates into physical comedy, and a camera move reveals that the "reflection" is actually a second Milo behind the panel, copying him badly.
+
+## Five hook alternatives
+1. The Late Reflection — Milo waves; the figure in the glass waves a beat later.
+2. The Wrong Smile — Milo smiles, but the figure frowns.
+3. The Mirror Test — Milo raises one finger; the figure raises two.
+4. The Silent Copycat — Milo moves quickly; the figure imitates him incorrectly.
+5. The Reflection Escapes — Milo leaves frame, but the figure remains behind.
+
+**Chosen hook:** The Wrong Smile. It communicates the anomaly immediately, requires no text, and gives Milo a readable facial reaction.
+
+## 30-second shot-by-shot storyboard
+| Time | Beat | Visual action |
+|---|---|---|
+| 0–3s | Hook | Milo smiles at a large glass panel. The figure on the other side frowns. Milo's smile drops into confusion. |
+| 3–7s | Test 1 | Milo raises his right hand. The figure copies him a beat late. |
+| 7–11s | Test 2 | Milo nods quickly. The figure gets it wrong and shakes its head instead. |
+| 11–16s | Escalation | Milo moves left and right. The figure scrambles to follow, repeatedly getting the movement wrong. |
+| 16–21s | Comedy peak | Milo suddenly freezes. The figure keeps moving and bumps its face against the glass. |
+| 21–26s | Reveal | Camera slides sideways, revealing a second Milo standing behind the glass panel. It is a clumsy copycat, not a reflection. |
+| 26–30s | Punchline | Original Milo points at himself. The second Milo copies the gesture incorrectly and points at its own nose. Original Milo laughs. |
+
+## Production design
+- Vertical 9:16; target 1080×1920; 30 FPS where supported.
+- One simple room, one large clear glass/acrylic panel, two matching Milo characters.
+- Preserve Milo's round white head, expressive eyes, black body/limbs, and exactly three distinctive hair tufts.
+- Keep the two characters visually identical; differentiate them by screen position and performance only.
+- Make the reveal with a simple lateral camera move. Avoid complicated mirror/refraction simulation.
+- Sound: light comic music, soft whooshes on movement tests, a muted comic bump on glass contact, short laugh at the end. Use licensed/original audio.
+- Editing: quick cuts during tests; hold on readable facial reactions and the final punchline.
+- Android-friendly approach: generate a small number of consistent key images/clips, then assemble with cuts and simple sound effects in a mobile editor.
+
+## Production risks and controls
+- AI may alter character identity between shots: reuse the same character reference and prompt; inspect hair tufts and body proportions.
+- AI may make the panel look like a literal mirror: describe it as a transparent glass partition, with the second Milo physically behind it.
+- The reveal may be spatially confusing: keep the panel edge visible during the lateral camera move and place the second Milo clearly on the far side.
+- Avoid simultaneous complex actions; use one clear gesture per shot.
+
+## Idea Engine 3.0 score
+| Criterion | Score |
+|---|---:|
+| Hook clarity and impact | 14/15 |
+| Curiosity and story comprehension | 14/15 |
+| Comedy / emotional recognition | 14/15 |
+| Twist and payoff strength | 14/15 |
+| Originality and distinctiveness | 13/15 |
+| Dialogue-free global readability | 10/10 |
+| Production feasibility | 8/10 |
+| Series / character potential | 5/5 |
+| **Total** | **92/100** |
+
+Scores are editorial estimates, not predictions of reach or virality.
+
+## Status and next action
+N13 is at storyboard stage only. Next: create a locked visual reference for the second Milo, generate shot assets, assemble a rough cut, and review continuity before publishing. Do not mark produced or published until confirmed.
