@@ -10,7 +10,7 @@
 | CHAR-001 | Canonical Milo character reference | `characters/milo-canonical-reference.png` | Canonical reference supplied; binary pending | Preserve user's original character identity. |
 | CHAR-002 | Milo character sheet | `characters/milo-character-sheet-v1.png` | Reference generated; binary pending | Character turnaround/expression reference. |
 | CHAR-003 | Milo twin reference | `characters/milo-twin-reference-v1.png` | Reference generated; binary pending | N13 continuity guide; identical design to Milo. |
-| CHAR-004 | Bimo character bible | `characters/bimo-character-bible-v1.png` | Draft; binary pending | Yellow robot concept; user approval not yet recorded. |
+| CHAR-004 | Bimo character bible | `characters/bimo-character-bible-v1.png` | Approved design; original stored in Dropbox; GitHub binary pending | User approved the uploaded yellow robot character bible on 2026-12-16. |
 | CHAR-005 | Kiko character concept | `characters/kiko-character-concept-v1.png` | Not located in current runtime | Earlier concept image; needs retrieval/export before upload. |
 | CHAR-006 | Luma character concept | `characters/luma-character-concept-v1.png` | Not located in current runtime | Earlier concept image; needs retrieval/export before upload. |
 | LOC-001 | Milo house concept 1 | `locations/milo-house/house-concept-1.png` | Superseded concept; binary pending | Earlier exterior/isometric proposal. |
@@ -45,6 +45,14 @@ The following four original image attachments were received in the conversation 
 | CHAR-007 | `1000443086.png` | `characters/milo-n13-mirror-delay-reference.webp` | Milo visual consistency / N13 twin reference board | Received in chat; binary upload pending |
 | STORY-002 | `1000443085.png` | `storyboards/n13-the-mirrors-delay-storyboard.webp` | N13 seven-shot storyboard | Received in chat; binary upload pending |
 | LOC-004 | `1000443088.png` | `locations/milo-house/house-concept-2-interior-approved.webp` | Selected House Concept 2 with floor plan and room interiors | Received in chat; binary upload pending |
-| CHAR-008 | `1000443087.png` | `characters/bimo-character-bible-v1.webp` | Bimo character bible visual sheet | Received in chat; binary upload pending |
+| CHAR-008 | `1000443087.png` | `characters/bimo-character-bible-v1.png` | Bimo character bible visual sheet | Uploaded to Dropbox; GitHub binary pending |
 
 Note: The attachments have a `.png` display filename, but their underlying file signatures indicate WebP image data. The intended repository filenames therefore use `.webp` to match the actual format. Rename only during a verified binary upload; preserve the originals in the conversation.
+
+
+## Bimo approval update — 2026-12-16
+- User approved Bimo's character design as official.
+- Character bible text: `assets/characters/BIMO-CHARACTER-BIBLE.md` (committed to GitHub).
+- Original approved concept image is stored in Dropbox at `/Milo Stickman Stories/Assets/characters/bimo-character-bible-v1.png`.
+- Generated supporting turnaround reference is stored in Dropbox at `/Milo Stickman Stories/Assets/characters/bimo-official-turnaround-v1.png`.
+- Both image binaries remain pending GitHub upload; do not mark them as uploaded there.
