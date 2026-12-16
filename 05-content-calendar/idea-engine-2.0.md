@@ -558,3 +558,27 @@ Quiet character-moment area. Include a bed, bedside table, and a simple storage 
 
 ## Next production step
 Create a simple top-down floor plan and three matching room reference views (living room, kitchen, bedroom), then lock the visual design after user review.
+
+
+## Milo's House — Preliminary Floor Plan v1
+**Date:** 2026-12-16  
+**Status:** Visual layout concept generated for review; not yet a technically validated architectural plan.
+
+### Preliminary layout
+- Single-storey compact house, approximately 8 m × 6 m as an illustrative concept.
+- Four principal rooms: living room, kitchen, Milo's bedroom, and bathroom.
+- Main entrance opens toward the living room.
+- Kitchen sits adjacent to the living/dining area.
+- Bedroom and bathroom are grouped on the opposite side for a clear, simple layout.
+- Visual identity: bright modern cartoon home, blue roof, white walls, yellow accents, warm wood, greenery, and a distinctive round window.
+- Recurring interior motifs: blue sofa, yellow refrigerator, star-pattern bed, rocket wall art, plants, and round window.
+
+### Continuity and production notes
+- The generated infographic is a visual concept reference, not a measured construction drawing.
+- The exact room dimensions and adjacency must be checked against a clean top-down plan before being treated as final.
+- Reuse the same room arrangement, furniture positions, doors, windows, and palette across episodes.
+- Keep the floor open enough for character movement and vertical 9:16 camera framing.
+- The generated image is present in the conversation; its binary asset has not been uploaded to this repository.
+
+### Next step
+Review the visual concept, then lock the top-down room arrangement and create separate consistent room reference images.
