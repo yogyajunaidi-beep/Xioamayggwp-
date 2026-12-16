@@ -181,7 +181,7 @@ for frame, angle in ((1,0.0),(38,math.radians(2)),(75,0.0),(113,math.radians(-2)
     root.keyframe_insert(data_path="rotation_euler", frame=frame, index=1)
 
 # Render settings: modest CPU preview, vertical composition.
-scene.render.engine='BLENDER_EEVEE_NEXT'
+scene.render.engine='BLENDER_EEVEE'
 scene.eevee.taa_render_samples=16
 scene.render.resolution_x=540
 scene.render.resolution_y=960
