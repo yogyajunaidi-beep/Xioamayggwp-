@@ -186,3 +186,10 @@ Note: The attachments have a `.png` display filename, but their underlying file 
 - Dropbox original: `/Milo Stickman Stories/Assets/locations/luma-secret-corner-v1.png` (2,917,186 bytes; upload completed and verified).
 - Written environment bible: `05-world/locations/LUMA-SECRET-CORNER-ENVIRONMENT-BIBLE-v1.md`.
 - GitHub binary image upload remains pending.
+
+
+## Milo World Geographic Map v1.0 — 2026-12-16
+- Visual map uploaded and verified in Dropbox: `/Milo Stickman Stories/Assets/locations/milo-world-geographic-map-v1.png` (3,107,237 bytes).
+- Written map bible committed: `05-world/MILO-WORLD-GEOGRAPHIC-MAP-v1.md`.
+- The map consolidates five user-approved locations. Spatial arrangement and fictional walking times are illustrative continuity guidance, not measured navigation data.
+- GitHub binary image upload remains pending.
