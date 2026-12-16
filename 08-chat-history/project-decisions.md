@@ -281,3 +281,11 @@ This file records project-relevant decisions and milestones, not a verbatim expo
 - The exterior, interior, illustrative floor plan, six functional zones, props, palette, and overall visual direction are now the official recurring location reference v1.0.
 - Dropbox original verified at `/Milo Stickman Stories/Assets/locations/bimo-workshop-v1.png` (2,467,981 bytes).
 - GitHub environment bible updated; binary image upload to GitHub remains pending.
+
+
+## 2026-12-16 — Town Square and Park visual concept
+- Created a detailed 3D cartoon environment sheet with star gate, central star fountain, clock tower, stage/gazebo, playground, rest area, kiosk, flower gardens, paths, aerial layout, side views, and sunset view.
+- Visual file uploaded and verified in Dropbox: `/Milo Stickman Stories/Assets/locations/milo-town-square-park-v1.png` (2,830,535 bytes).
+- Written environment bible: `05-world/locations/TOWN-SQUARE-AND-PARK-ENVIRONMENT-BIBLE-v1.md`.
+- The broad location concept was previously approved; this detailed visual sheet awaits specific approval.
+- GitHub binary image upload remains pending.
