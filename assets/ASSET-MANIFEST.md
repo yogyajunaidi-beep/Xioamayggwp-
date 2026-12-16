@@ -92,3 +92,11 @@ Note: The attachments have a `.png` display filename, but their underlying file 
 - Visual draft: `luma-character-concept-draft-v1.png`, uploaded to Dropbox at `/Milo Stickman Stories/Assets/characters/`.
 - Written draft: `assets/characters/LUMA-CHARACTER-CONCEPT-DRAFT.md` committed to GitHub.
 - Status: **Draft / awaiting user approval**. Do not mark as canonical until explicit approval of this specific design.
+
+
+## Luma official approval — 2026-12-16
+- User approved Luma's soft lavender/purple luminous creature design.
+- Official Character Bible: `assets/characters/LUMA-CHARACTER-BIBLE.md` committed to GitHub.
+- Official visual bible: `luma-character-bible-v1.png` stored in Dropbox at `/Milo Stickman Stories/Assets/characters/`.
+- Initial concept draft is marked superseded by the approved Character Bible.
+- GitHub binary upload for the visual bible remains pending.
