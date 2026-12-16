@@ -229,3 +229,13 @@ This file records project-relevant decisions and milestones, not a verbatim expo
 - GitHub text: `assets/characters/LUMA-CHARACTER-BIBLE.md`.
 - Dropbox visual: `/Milo Stickman Stories/Assets/characters/luma-character-bible-v1.png`.
 - GitHub image binary remains pending.
+
+
+## 2026-12-16 — Milo redesign v2.0 approved
+- User selected Option A, image 1: Modern Stickman, and explicitly approved it as Milo's new official design.
+- Official look: modern 3D cinematic stickman, round white head, exactly three curved black hair tufts, expressive eyes/brows, slim black body, red scarf, brown crossbody satchel with yellow star emblem, white gloves, red-and-white sneakers.
+- Milo remains the main protagonist. Do not give Milo animal features, fur, animal ears, striped tail, or inventor goggles; preserve distinction from Kiko.
+- The prior black-and-white base design is superseded for future production by Milo Character Bible v2.0.
+- GitHub written bible: `02-character/character-bible.md`.
+- Approved image stored in Dropbox: `/Milo Stickman Stories/Assets/characters/milo-character-bible-v2-approved.png`.
+- GitHub binary upload remains pending.
