@@ -1,6 +1,6 @@
 # Milo World Bible v1.0
 
-**Status:** World framework draft, 2026-12-16.  
+**Status:** Official world framework approved by the user on 2026-12-16.  
 **Universe:** Milo Stickman Stories  
 **Visual style:** 3D cinematic cartoon; bright, warm, playful, readable at mobile size.  
 **Story format:** Dialogue-free visual storytelling for a global audience.  
@@ -44,7 +44,7 @@ Production continuity:
 - Keep the house's blue/white/yellow identity recognizable from exterior to interior.
 
 ### 3.2 Town Square and Park
-**Status:** Proposed; not yet visually approved.  
+**Status:** Concept approved by the user on 2026-12-16; detailed visual reference still to be developed.  
 **Role:** Public gathering place for play, friendship, chance encounters, and physical comedy.
 
 Proposed visual elements:
@@ -112,10 +112,12 @@ These are story affinities, not restrictions. Any character can visit any locati
 | Location | Current status |
 |---|---|
 | Milo's House — Concept 2 and interior direction | User-approved |
-| Town Square and Park | Proposed; approval pending |
-| Shops and Market Street | Proposed; approval pending |
-| Bimo's Workshop | Proposed; approval pending |
-| Secret Corners and Hidden Places | Proposed; approval pending |
+| Town Square and Park | Concept approved; detailed visual design pending |
+| Shops and Market Street | Concept approved; detailed visual design pending |
+| Bimo's Workshop | Concept approved; detailed visual design pending |
+| Secret Corners and Hidden Places | Concept approved; detailed visual design pending |
+
+The user approved all four proposed location concepts on 2026-12-16. This approval confirms the concepts and their roles, not final detailed environment artwork, floor plans, or camera layouts.
 
 ## 8. Source assets and archive notes
 - Milo's House concept and interior reference: user-selected Concept 2 image stored in project conversation; Dropbox/GitHub binary status should be checked separately before production.
