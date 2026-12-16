@@ -1,6 +1,6 @@
 # Luma — Character Concept Draft v1.0
 
-**Status:** Draft for user review; not approved as canon.  
+**Status:** Superseded by approved Luma Character Bible v1.0 (user approval: 2026-12-16).  
 **Created:** 2026-12-16  
 **Visual draft:** Dropbox `/Milo Stickman Stories/Assets/characters/luma-character-concept-draft-v1.png`.
 
@@ -48,5 +48,5 @@ These visual details are proposals and may be revised or rejected.
 4. Keep Luma visually distinct from Milo, Bimo, and Kiko.
 5. Do not add new permanent accessories or exact biography details without approval.
 
-## Open decision
-User review required: approve the visual concept, request revisions, or reject it.
+## Approval outcome
+User approved this visual concept on 2026-12-16. The official character bible is `assets/characters/LUMA-CHARACTER-BIBLE.md`.
