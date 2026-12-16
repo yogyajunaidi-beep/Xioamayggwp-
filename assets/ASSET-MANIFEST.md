@@ -100,3 +100,11 @@ Note: The attachments have a `.png` display filename, but their underlying file 
 - Official visual bible: `luma-character-bible-v1.png` stored in Dropbox at `/Milo Stickman Stories/Assets/characters/`.
 - Initial concept draft is marked superseded by the approved Character Bible.
 - GitHub binary upload for the visual bible remains pending.
+
+
+## Milo Character Bible v2.0 — approved 2026-12-16
+- User selected Option A, image 1: Modern Stickman, and explicitly approved the redesigned Milo.
+- Official visual reference: `milo-character-bible-v2-approved.png`, uploaded and verified in Dropbox at `/Milo Stickman Stories/Assets/characters/` (2,149,229 bytes).
+- Official written bible updated at `02-character/character-bible.md`.
+- GitHub visual binary upload remains pending.
+- The prior black-and-white base design is superseded for future production; preserve Milo's round white head, exactly three black hair tufts, black stickman body, red scarf, brown star satchel, white gloves, and red-white sneakers.
