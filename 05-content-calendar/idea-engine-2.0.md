@@ -619,3 +619,36 @@ The user approved the generated interior reference set as the recurring interior
 Continuity palette: blue primary, yellow accents, white, warm wood, gray details. Keep room arrangement, furniture placement, doors/windows, lighting, and proportions consistent across episodes. Treat this as the approved visual direction; exact measurements and technical floor plan remain illustrative and are not certified architectural specifications.
 
 The generated image remains in the conversation; its binary asset has not been uploaded to GitHub.
+
+
+# Character Bible — Bimo Visual Concept v1
+**Date:** 2026-12-16  
+**Status:** Initial visual concept generated; awaiting user approval.
+
+## Character role and personality
+- Role: Milo's clever robot friend and helpful problem-solver.
+- Personality: smart, confident, helpful, inventive; sometimes miscalculates.
+- Story function: offers solutions, builds gadgets, counts/measures, and creates comic complications when calculations go wrong.
+
+## Provisional visual direction
+- Small, friendly, compact yellow robot.
+- Rounded yellow head/body shell with a dark face display.
+- Large expressive white eyes and a friendly mouth.
+- Small antenna with a round yellow tip.
+- Dark graphite joints and limbs, cyan-blue side details and chest display.
+- Rounded hands and feet; readable silhouette at phone size.
+- Palette shown in concept: yellow #FFD200, graphite #1F1F1F, gray #9AA0A6, neon blue #00C7FF, white #FFFFFF.
+
+## Expression and action vocabulary
+Expressions proposed: happy, laughing, curious, surprised, thinking hard, confused, miscalculation, proud.
+Actions proposed: building gadgets, calculating, helping Milo, experimenting, presenting a new idea.
+
+## Continuity requirements
+- Keep head/body proportions, antenna, face display, side details, chest display, joints, and palette consistent.
+- Use the same reference image for every generated shot.
+- Bimo must remain visually distinct from Milo and other supporting characters.
+- The generated sheet is a concept reference, not a locked final model; user approval is pending.
+- Age-equivalent, height, weight, and battery details printed in the infographic are decorative concept suggestions only, not canon.
+
+## Next step
+User reviews the concept. If approved, lock the visual direction and define Bimo's signature movement, strengths/flaws, and recurring comic behavior. Then develop Kiko and Luma.
