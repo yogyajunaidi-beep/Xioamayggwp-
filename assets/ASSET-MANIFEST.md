@@ -77,3 +77,11 @@ Note: The attachments have a `.png` display filename, but their underlying file 
 - Draft visual: `kiko-character-concept-draft-v1.png`, uploaded to Dropbox at `/Milo Stickman Stories/Assets/characters/`.
 - Written draft: `assets/characters/KIKO-CHARACTER-CONCEPT-DRAFT.md` committed to GitHub.
 - Status: **Draft / awaiting user approval**. Not canonical; no final character bible or animation pack until approval.
+
+
+## Kiko official approval — 2026-12-16
+- User approved Kiko's purple-and-cream agile companion-creature design.
+- Official Character Bible: `assets/characters/KIKO-CHARACTER-BIBLE.md` committed to GitHub.
+- Official visual bible: `kiko-character-bible-v1.png` stored in Dropbox at `/Milo Stickman Stories/Assets/characters/`.
+- Initial concept draft remains archived and is marked superseded by the approved Character Bible.
+- GitHub binary upload for the visual bible remains pending.
