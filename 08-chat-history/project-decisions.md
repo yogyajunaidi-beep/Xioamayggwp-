@@ -311,3 +311,11 @@ This file records project-relevant decisions and milestones, not a verbatim expo
 - Bakery, minimarket, tools/gadgets shop, bookshop, cafe, snack kiosk, clothing/accessories shop, daily market, and direct Town Square connection are now the official recurring location design v1.0.
 - Dropbox original verified at `/Milo Stickman Stories/Assets/locations/milo-shops-market-street-v1.png` (2,754,926 bytes).
 - GitHub environment bible updated; binary image upload to GitHub remains pending.
+
+
+## 2026-12-16 — Luma's Secret Corner visual design approved
+- User approved the detailed visual design with “Cocok”.
+- Star Tree, Secret Portal, Crystal Cave, Magical Waterfall, Wooden Bridge, Light Garden, Clue Stone, and Mysterious Artifact are now the official recurring location features v1.0.
+- Original visual uploaded and verified in Dropbox at `/Milo Stickman Stories/Assets/locations/luma-secret-corner-v1.png` (2,917,186 bytes).
+- Written environment bible: `05-world/locations/LUMA-SECRET-CORNER-ENVIRONMENT-BIBLE-v1.md`.
+- GitHub binary image upload remains pending.
