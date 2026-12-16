@@ -108,3 +108,11 @@ Note: The attachments have a `.png` display filename, but their underlying file 
 - Official written bible updated at `02-character/character-bible.md`.
 - GitHub visual binary upload remains pending.
 - The prior black-and-white base design is superseded for future production; preserve Milo's round white head, exactly three black hair tufts, black stickman body, red scarf, brown star satchel, white gloves, and red-white sneakers.
+
+
+## Milo v2.0 production prompt migration — 2026-12-16
+- Master character prompt updated: `03-ai-prompts/master-character-prompt.md`.
+- N13 video prompt pack v2.0 created: `03-ai-prompts/N13-THE-MIRRORS-DELAY-VIDEO-PROMPTS-v2.md`.
+- N13 storyboard v2.0 created: `04-storyboards/N13-THE-MIRRORS-DELAY-STORYBOARD-v2.md`.
+- All three documents use the approved Milo v2.0 design: exactly three hair tufts, red scarf, brown star satchel, white gloves, red-white sneakers, black stickman body, round white head.
+- Existing storyboard visual image is not yet updated; it must be regenerated with Milo v2.0 before use as a matching visual reference.
