@@ -76,3 +76,13 @@ This file records project-relevant decisions and milestones, not a verbatim expo
 - Research distinction: Instagram and YouTube evidence is not proof of Facebook Reels performance. Public views do not reveal private retention or share metrics. Platform-specific results must be measured separately.
 - This is a documented design blueprint, not a claim that automated trend monitoring has been deployed.
 - Next actions: create competitor observation and trend scan templates; generate a new original idea batch; choose three diverse concepts for a small Facebook Reels test; learn from actual account insights.
+
+
+## 2026-12-16 — Competitor intelligence and Idea Engine 3.0 batch 01
+- Initial public competitor pattern review completed for Alan Becker, Zack D. Films, and Pencilmation.
+- Learning: Alan Becker = consistent stick-figure identity and visual serial storytelling; Zack D. Films = curiosity-led short premises and concise payoff; Pencilmation = physical comedy, escalation, and readable punchlines.
+- Meta's official Reels guidance emphasizes entertaining, digestible, relatable content and a grab-maintain-reward attention structure. Meta's March 2026 original-content update reinforces the importance of original creative work on Facebook.
+- Research is a dated public snapshot. YouTube/Instagram observations do not establish Facebook performance; public views do not reveal private retention or satisfaction metrics.
+- Added 30 new original concept proposals N01–N30 to the Idea Engine archive. These are ideas only, not produced or published.
+- First shortlist for hook testing/storyboard: N13 The Mirror's Delay (93), N04 The Self-Folding Laundry (92), N11 The Remote Control Mix-Up (92), N20 The Sneaky Paintbrush (92), N29 The Copycat Footprints (92). Scores are editorial estimates, not forecasts.
+- Next: develop one selected concept with five hook alternatives and a shot-by-shot storyboard, then plan a small production test.
