@@ -1,6 +1,6 @@
 # Shops and Market Street — Environment Bible v1.0
 
-**Status:** Detailed visual concept draft created 2026-12-16; awaits specific user approval.  
+**Status:** Detailed visual design approved by the user on 2026-12-16; official recurring Milo World location reference v1.0.  
 **World:** Milo Stickman Stories  
 **Role:** Everyday shopping, food, community encounters, object-based comedy, and the start of small adventures.  
 **Visual asset:** Dropbox `/Milo Stickman Stories/Assets/locations/milo-shops-market-street-v1.png`.
@@ -63,7 +63,7 @@ A cheerful, colorful pedestrian-friendly shopping street connected directly to M
 
 ## 9. Status and limitations
 - The broad Shops and Market Street concept was approved by the user as part of the Milo World concept set.
-- This detailed visual sheet is a production design proposal and needs separate approval before becoming the locked official location reference.
+- The user explicitly approved this detailed visual sheet on 2026-12-16; it is now the locked official recurring location reference v1.0.
 - The top-down view is illustrative, not a measured urban or construction plan.
 
 ## 10. Asset status
