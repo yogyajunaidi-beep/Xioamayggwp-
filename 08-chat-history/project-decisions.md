@@ -274,3 +274,10 @@ This file records project-relevant decisions and milestones, not a verbatim expo
 - Approved: Town Square and Park; Shops and Market Street; Bimo's Workshop; Secret Corners and Hidden Places.
 - Approval is for the concept direction and story role. Detailed environment visual sheets, floor layouts, props, and camera references are still pending development.
 - Updated `05-world/MILO-WORLD-BIBLE-v1.md` and asset manifest.
+
+
+## 2026-12-16 — Bimo Workshop visual design approved
+- User approved the specific Bimo Workshop environment design with “Cocok”.
+- The exterior, interior, illustrative floor plan, six functional zones, props, palette, and overall visual direction are now the official recurring location reference v1.0.
+- Dropbox original verified at `/Milo Stickman Stories/Assets/locations/bimo-workshop-v1.png` (2,467,981 bytes).
+- GitHub environment bible updated; binary image upload to GitHub remains pending.
