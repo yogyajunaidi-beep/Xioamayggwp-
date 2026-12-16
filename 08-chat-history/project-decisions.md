@@ -173,3 +173,12 @@ This file records project-relevant decisions and milestones, not a verbatim expo
 - Maintain consistent room arrangement, furniture, doors/windows, lighting, and proportions across episodes.
 - Exact measurements remain illustrative, not validated architectural specifications.
 - Binary image remains in the conversation and has not been uploaded to GitHub.
+
+
+## 2026-12-16 — Bimo visual concept generated
+- Generated an initial Bimo character-bible sheet for user review.
+- Proposed look: compact yellow robot, dark face display, large expressive eyes, round-tip antenna, graphite joints, cyan-blue details and chest display.
+- Personality/function: clever, confident, helpful, inventive, but sometimes miscalculates; Milo's robot friend and problem-solver.
+- Expression/action set and color palette are provisional.
+- User approval is pending; do not treat the visual design as canon until explicitly approved.
+- Generated image is present in the conversation; binary asset has not been uploaded to GitHub.
