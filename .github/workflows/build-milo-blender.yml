@@ -13,7 +13,7 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 45
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -23,17 +23,18 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y blender
 
-      - name: Build Milo model, rig, blend file and preview
+      - name: Render Milo storyboard animation
         run: |
           mkdir -p build
-          blender --background --python 06-production/blender/build_milo_headless.py
+          blender --background --python 06-production/blender/build_milo_storyboard.py
 
       - name: Upload Blender outputs
         uses: actions/upload-artifact@v4
         with:
-          name: milo-v2-blender-build
+          name: milo-mirrors-delay-video
           path: |
-            build/milo_v2_procedural_draft.blend
-            build/milo_v2_preview.png
+            build/milo_mirrors_delay_storyboard.blend
+            build/milo_mirrors_delay_preview.png
+            build/milo_the_mirrors_delay_whatsapp.mp4
           if-no-files-found: error
           retention-days: 14
