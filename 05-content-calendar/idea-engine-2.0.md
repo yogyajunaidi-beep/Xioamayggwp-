@@ -408,3 +408,45 @@ N13 is at storyboard stage only. Next: create a locked visual reference for the 
 - Expression set: happy, confused, suspicious, surprised, panicked, annoyed, strained, delayed/awkward, laughing.
 - The generated board is a guide, not a replacement for the user's canonical Milo reference image.
 - Next: generate seven shot assets using the same character reference, then assemble and inspect continuity.
+
+
+## N13 — Seven AI video clip prompts (production pack v1)
+**Date:** 2026-12-16  
+**Status:** Prompt pack prepared; clips not rendered, assembled, or published.
+
+### Global continuity instruction (apply to every clip)
+Use the supplied canonical Milo character reference image. Preserve the exact round white head, large expressive eyes, black stick body and limbs, and exactly three curved black hair tufts. Keep body proportions, materials, lighting style, and facial design consistent. Cinematic 3D cartoon, clean simple room, large transparent glass partition with a visible edge and subtle reflections. No dialogue, no captions, no logos, no extra characters. Vertical 9:16 composition. Keep Milo's full head and gestures inside the frame. Do not redesign Milo.
+
+### Clip 1 — The Wrong Smile (0–3s)
+Milo stands in front of a large transparent glass partition and gives his reflection a cheerful wide smile. The identical Milo figure on the far side of the glass unexpectedly frowns instead. Milo's smile slowly disappears; his eyes widen in confusion. Medium close shot, clear view of both faces and the glass edge. End with Milo leaning slightly closer.
+
+### Clip 2 — Delayed Wave (3–7s)
+Continue with the exact same room, camera side, lighting, glass partition, and character design. Milo slowly raises his right hand and waves once. The second Milo behind the glass stays still for a brief beat, then raises the corresponding hand late. Milo watches the delay with a puzzled expression. Keep the movement simple and readable.
+
+### Clip 3 — Wrong Nod (7–11s)
+Same setup and continuity. Milo nods his head twice. The figure behind the glass incorrectly shakes its head instead, slightly late. Milo stops and tilts his head, testing what he saw. Use a medium two-shot; no camera jump or character redesign.
+
+### Clip 4 — Left-Right Scramble (11–16s)
+Same setup. Milo takes two quick steps left, then two steps right. The second Milo behind the glass reacts late and scrambles in the wrong direction before correcting itself. Milo becomes suspicious. Keep the glass partition fixed and clearly between them. Avoid chaotic motion or extra limbs.
+
+### Clip 5 — The Glass Bump (16–21s)
+Milo suddenly freezes completely with a curious expression. The second Milo behind the glass continues moving for a moment, fails to stop in time, and gently bumps its forehead against the transparent glass. Show a harmless comic impact, a tiny vibration, and a surprised face. No breaking glass, injury, or dangerous impact.
+
+### Clip 6 — The Reveal (21–26s)
+Begin from the same frontal composition. The camera smoothly slides sideways, revealing the edge of the transparent partition and proving that the second Milo is a real identical character physically standing on the other side, not a reflection. Both characters remain visible, separated by the glass. The second Milo looks dizzy and embarrassed after the bump. Make the spatial relationship unmistakable.
+
+### Clip 7 — Nose Point Punchline (26–30s)
+Both Milos face each other across the same glass partition. Original Milo points at his own chest. The second Milo copies the gesture incorrectly and points at its own nose. Original Milo bursts into silent laughter; the second Milo looks confused. Hold the final comic expression briefly. End cleanly.
+
+### Editing and assembly notes
+- Target timeline: 0–3, 3–7, 7–11, 11–16, 16–21, 21–26, 26–30 seconds.
+- Generate each clip separately with the same character reference and matching environment reference.
+- If the video generator cannot guarantee exact duration, generate slightly longer clips and trim to the timeline.
+- Use hard cuts for clips 1–5; use a smooth lateral camera move only inside clip 6.
+- Add light original/licensed comic music, subtle whooshes for movement, a soft comic glass-bump sound, and a short laugh cue. No spoken words.
+- Inspect every clip for three hair tufts, stable head/body proportions, correct screen direction, and the glass edge.
+- Do not use the generated storyboard or character sheet as a substitute for the canonical Milo reference if the two differ.
+- Export target: 1080×1920, 30 FPS, H.264 MP4 if supported by the editing app.
+
+### Production status
+Prompt pack complete. All seven clips remain **not rendered**. Rough cut, sound mix, final export, and publication remain pending.
