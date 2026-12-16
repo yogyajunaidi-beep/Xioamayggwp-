@@ -121,11 +121,7 @@ for rig in (original_rig,duplicate_rig):
         pose_key(rig,900,bone,(0,0,0))
 
 # Keep both character actions on the authored storyboard timing.
-# Linear motion between authored beats.
-for obj in (original_rig,duplicate_rig):
-    if obj.animation_data and obj.animation_data.action:
-        for fc in obj.animation_data.action.fcurves:
-            for kp in fc.keyframe_points: kp.interpolation="BEZIER"
+# Keep Blender's default Bezier interpolation for the authored keyframes.
 
 scene.frame_set(1)
 scene.render.image_settings.file_format="PNG"
