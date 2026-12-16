@@ -200,3 +200,11 @@ Note: The attachments have a `.png` display filename, but their underlying file 
 - Production storyboard text committed: `04-storyboards/N13-THE-MIRRORS-DELAY-PRODUCTION-STORYBOARD-v2.1.md`.
 - Seven-shot story and exact timing remain canonical. The 12-panel visual sheet is a draft; costume/timing details require QA against Milo v2.0 and the locked shot list.
 - GitHub binary image upload remains pending.
+
+
+## N13 Flow Production Storyboard v3.0 — 2026-12-16
+- Updated `04-storyboards/N13-THE-MIRRORS-DELAY-PRODUCTION-STORYBOARD-v2.1.md` to v3.0 content for four Google Flow scenes, each no longer than 8 seconds.
+- Final edit target: 30 seconds; generate four 8-second clips and trim Scene 4 to 6 seconds.
+- Every scene now includes action timing, camera direction, a ready-to-use visual prompt, and timestamped sound-effect/music cues.
+- Includes master audio list, negative prompt, continuity rules, and edit/export checklist.
+- Storyboard visual contact sheet remains a draft; use the text scene cards as the production source of truth.
