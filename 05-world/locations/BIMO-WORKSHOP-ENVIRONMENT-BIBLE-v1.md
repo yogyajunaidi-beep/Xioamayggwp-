@@ -1,6 +1,6 @@
 # Bimo's Workshop — Environment Bible v1.0
 
-**Status:** Visual concept draft created 2026-12-16; detailed design awaits user approval.  
+**Status:** Visual concept approved by the user on 2026-12-16; official recurring Milo World location reference v1.0.  
 **World:** Milo Stickman Stories  
 **Purpose:** Bimo's recurring base for inventions, experiments, calculations, and harmless gadget mishaps.  
 **Visual asset:** Dropbox `/Milo Stickman Stories/Assets/locations/bimo-workshop-v1.png`.
@@ -64,14 +64,12 @@ A single main workshop space with clearly differentiated functional zones:
 5. Avoid random extra machinery that changes the room layout.
 6. Match the approved Bimo design; do not redesign Bimo as part of the environment.
 7. Follow the Milo Stickman Stories Originality & Rights Policy.
-8. Do not treat this visual concept as final canon until the user approves the specific environment design.
+8. The user approved this specific environment design on 2026-12-16; treat it as the official Bimo's Workshop visual reference v1.0.
 
-## 9. Approval checklist
-- Exterior architecture and palette.
-- Interior room layout and six functional zones.
-- Main props and prototype shelf.
-- Overall 3D cartoon style and lighting.
-- Character scale and camera views.
+## 9. Approval record
+- User explicitly approved the visual design with the response: “Cocok” on 2026-12-16.
+- The exterior, interior, illustrative floor plan, six functional zones, props, palette, and visual direction are approved as the recurring workshop reference.
+- The layout remains illustrative, not an architectural construction plan.
 
 ## 10. Asset status
 - Visual concept draft: Dropbox `bimo-workshop-v1.png` (2,467,981 bytes; upload verified).
