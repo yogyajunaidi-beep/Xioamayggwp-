@@ -4,7 +4,7 @@
 - User wants to build Facebook Reels from zero toward monetization.
 - Main character reference: user-provided black-and-white stickman image with round white head, expressive eyes, black body, and distinctive hair tufts.
 - Target audience selected: International.
-- Genre selected: Comedy + everyday-life stories + plot twists.
+- Initial genre selected: comedy, everyday-life stories, and unexpected twists.
 - Production selected: AI images + AI video.
 - Business goal: monetization and a long-term business.
 
@@ -15,9 +15,28 @@
 - Language format: **No dialogue + visual storytelling**.
 - Animation style: **3D cinematic cartoon**.
 - Palette: #111111, #FFFFFF, #D9D9E0, #FFD54A.
+- Target audience: international / global.
 
-## 2026-12-16 — Initial editorial direction
-Content pillars proposed: everyday comedy, friendship stories, unexpected twists, emotional stories, and creative adventures. Initial episode concept: **The Mystery Box**.
+## 2026-12-16 — Editorial direction refined
+- Comedy is the primary genre.
+- Supporting elements: mystery and plot twists, adventure, friendship, and emotion.
+- Initial editorial mix: comedy 50%, mystery/twist 20%, adventure 15%, friendship 10%, emotional 5%.
+- These percentages are planning targets, not validated audience data.
+- Target duration for initial Reels tests: 20–45 seconds.
+- Storytelling remains dialogue-free and globally understandable.
+
+## 2026-12-16 — Milo Idea Engine 2.0
+- User approved upgrading the idea system beyond a simple list of titles.
+- Idea workflow: Idea Universe → trend/hook/twist development → quality and feasibility filter → production pipeline → performance learning.
+- Each concept should include title, hook, visual story, twist/payoff, quality score, and production recommendation.
+- Internal scoring: hook 20, curiosity/watch-through 20, twist/payoff 20, humor/emotional clarity 15, dialogue-free global readability 10, production feasibility 10, series potential 5.
+- Scores are editorial judgments, not predictions of virality.
+- Anti-repetition registry is required; do not repeat produced concepts or near-identical premises.
+- Initial ten comedy concepts are archived in 05-content-calendar/idea-engine-2.0.md. They are ideas only, not produced or published.
+
+## 2026-12-16 — Blender paused
+- User explicitly chose to skip the Blender topic for now.
+- Blender Studio files remain in the repository as archived work; do not treat Blender as the active production path unless the user reopens it.
 
 ## 2026-12-16 — GitHub archive
 - Connected GitHub account: yogyajunaidi-beep.
@@ -26,11 +45,11 @@ Content pillars proposed: everyday comedy, friendship stories, unexpected twists
 - User selected this existing repository for the Milo project archive.
 
 ## Conversation archive scope
-This file records project-relevant decisions and milestones, not a verbatim export of every message. Future sessions should append dated decisions, deliverables, asset locations, production status, analytics, and next actions.
+This file records project-relevant decisions and milestones, not a verbatim export of every message. Future sessions should append dated decisions, deliverables, asset locations, production status, analytics, and next actions. GitHub does not automatically synchronize future chat messages; updates must be committed deliberately.
 
 ## Next actions
-1. Create separate final logo, avatar, and Facebook cover exports and add them to 01-branding/assets/ when available.
-2. Preserve the original character reference image in 02-character/assets/ when it can be uploaded.
-3. Complete Episode 001 shot list and generation prompts.
-4. Create Facebook Page and record its public URL and handle (do not store passwords or secrets).
-5. Start publishing and log real performance data.
+1. Expand the idea bank in controlled batches and check for duplicate premises.
+2. Select one top-scoring, feasible concept for a shot-by-shot storyboard and prompts.
+3. Preserve the original character reference image in 02-character/assets/ when it can be uploaded.
+4. Start publishing and log real performance data.
+5. Review monetization eligibility in the Facebook Professional Dashboard when the account has sufficient activity.
