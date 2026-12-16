@@ -28,6 +28,10 @@ jobs:
           mkdir -p build
           blender --background --python 06-production/blender/build_milo_storyboard.py
 
+      - name: Mix original music and timed sound effects
+        run: |
+          python3 06-production/blender/mix_milo_audio.py
+
       - name: Verify rendered files
         run: |
           echo "Build directory contents:"
@@ -44,5 +48,6 @@ jobs:
             build/milo_mirrors_delay_storyboard.blend
             build/milo_mirrors_delay_preview.png
             build/milo_the_mirrors_delay_whatsapp.mp4
+            build/milo_n13_original_audio.wav
           if-no-files-found: error
           retention-days: 14
