@@ -123,3 +123,12 @@ This file records project-relevant decisions and milestones, not a verbatim expo
 - Supporting-character descriptions are approved starting concepts; their visual designs and detailed character bibles are not yet finalized.
 - Ensemble principle: introduce characters gradually; maintain dialogue-free global readability; Milo remains the clear lead.
 - Next: develop the supporting cast's visual identities, signature movement, strengths/flaws, and relationship dynamics.
+
+
+## 2026-12-16 — Milo World approved
+- User approved **Milo World** as the shared main setting for the Milo Universe.
+- Approved concept: a modern fantasy town with recurring everyday and adventure locations.
+- Proposed locations: Milo's home; town square/park; shops/market; workshop/laboratory; secret corners/hidden rooms.
+- These are setting proposals, not finalized location designs or maps.
+- Rules: dialogue-free global readability, clear visual cause-and-effect, comedy-led stories with mystery/adventure/friendship/emotion as supporting elements, Milo remains the lead, and recurring locations maintain continuity.
+- Next: define the town layout and design the first recurring location.
