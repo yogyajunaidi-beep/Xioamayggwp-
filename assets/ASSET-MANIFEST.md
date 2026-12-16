@@ -63,3 +63,11 @@ Note: The attachments have a `.png` display filename, but their underlying file 
 - Written production guide: `assets/characters/BIMO-EXPRESSION-ACTION-GUIDE.md` committed to GitHub.
 - Visual sheet GitHub binary upload remains pending.
 - Expression/action guide status: production reference draft pending user review.
+
+
+## Bimo signature movement guide v2 — 2026-12-16
+- User selected a contextual combination of miscalculation comedy, new-idea discovery, and playful robot action.
+- Visual v2 sheet: `bimo-signature-movement-guide-v2.png`, stored in Dropbox at `/Milo Stickman Stories/Assets/characters/`.
+- Written guide updated: `assets/characters/BIMO-EXPRESSION-ACTION-GUIDE.md`.
+- Visual v2 binary remains pending GitHub upload.
+- Movement direction is approved; individual animation timing and scene-specific choreography remain production decisions.
