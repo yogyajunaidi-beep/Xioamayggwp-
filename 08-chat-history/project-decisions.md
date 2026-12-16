@@ -191,3 +191,13 @@ This file records project-relevant decisions and milestones, not a verbatim expo
 - If an original asset is inaccessible or upload fails, label it pending and report the blocker honestly.
 - Drafts remain separate from approved/canonical assets.
 - Never upload secrets or credentials.
+
+
+## 2026-12-16 — Permanent originality and rights policy approved
+- User explicitly approved a permanent originality and rights policy for all Milo Stickman Stories assets.
+- All assets must be created specifically for the project or have documented licenses/permissions that clearly allow intended commercial use and publication.
+- No third-party characters, logos, scripts, scenes, distinctive visual identities, music, footage, or artwork may be used without permission or a suitable license.
+- AI-generated output is not automatically copyright-protected, exclusive, non-infringing, or free of third-party resemblance. Review service terms and outputs before approval/publication.
+- Preserve prompts, original files, source/license evidence, dates, versions, and meaningful revision history where available.
+- Unverified rights status must be marked **Needs review**; do not claim “copyright-free,” exclusive ownership, or legal clearance without evidence.
+- Policy document: `08-chat-history/ORIGINALITY-AND-RIGHTS-POLICY.md`.
