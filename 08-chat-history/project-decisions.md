@@ -104,3 +104,11 @@ This file records project-relevant decisions and milestones, not a verbatim expo
 - Continuity rule: both Milos are identical in design, proportions, and colors; distinguish them only through position, expression, and movement timing. Preserve the canonical Milo identity and three hair tufts.
 - The generated board is available in the conversation; its binary copy has not been committed to GitHub.
 - Next: generate the seven shot assets with the same character reference, assemble a rough cut, and inspect character continuity.
+
+
+## 2026-12-16 — N13 seven-clip production prompt pack prepared
+- User approved moving to seven-clip production.
+- Prepared seven separate video-generation prompts with shared continuity instructions and target timings: 0–3s wrong smile; 3–7s delayed wave; 7–11s wrong nod; 11–16s left-right scramble; 16–21s gentle glass bump; 21–26s lateral reveal of second Milo; 26–30s nose-point punchline.
+- Global constraints: canonical Milo reference, exactly three hair tufts, identical Milo designs, transparent glass partition, vertical 9:16, dialogue-free 3D cartoon, stable character proportions and environment.
+- The assistant can prepare prompts and editing instructions but has not rendered video files. No clips are yet confirmed generated; no rough cut, export, or publication.
+- Next: run the seven prompts in an available AI video generator, then assemble and review continuity.
