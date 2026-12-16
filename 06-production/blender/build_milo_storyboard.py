@@ -120,13 +120,7 @@ for rig in (original_rig,duplicate_rig):
         pose_key(rig,810,bone,(0,0,radians(10)))
         pose_key(rig,900,bone,(0,0,0))
 
-# Slightly offset second character's reaction to establish the delayed/mismatched gag.
-for fc in duplicate_rig.animation_data.action.fcurves if duplicate_rig.animation_data and duplicate_rig.animation_data.action else []:
-    for kp in fc.keyframe_points:
-        kp.co.x += 6
-        kp.handle_left.x += 6
-        kp.handle_right.x += 6
-
+# Keep both character actions on the authored storyboard timing.
 # Linear motion between authored beats.
 for obj in (original_rig,duplicate_rig):
     if obj.animation_data and obj.animation_data.action:
