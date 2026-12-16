@@ -319,3 +319,12 @@ This file records project-relevant decisions and milestones, not a verbatim expo
 - Original visual uploaded and verified in Dropbox at `/Milo Stickman Stories/Assets/locations/luma-secret-corner-v1.png` (2,917,186 bytes).
 - Written environment bible: `05-world/locations/LUMA-SECRET-CORNER-ENVIRONMENT-BIBLE-v1.md`.
 - GitHub binary image upload remains pending.
+
+
+## 2026-12-16 — Milo World Geographic Map v1.0
+- Created a unified isometric map connecting Milo's House, Bimo's Workshop, Town Square and Park, Shops and Market Street, and Luma's Secret Corner.
+- Proposed spatial arrangement: central square, market adjoining it, Milo's House in nearby residential area, Bimo's Workshop in a creative/technology area, and Luma's sanctuary at the wooded/crystal edge.
+- Fictional walking-time estimates are illustrative continuity guidance only, not measured distances.
+- Original map uploaded and verified in Dropbox at `/Milo Stickman Stories/Assets/locations/milo-world-geographic-map-v1.png` (3,107,237 bytes).
+- Written map bible: `05-world/MILO-WORLD-GEOGRAPHIC-MAP-v1.md`.
+- GitHub binary image upload remains pending.
