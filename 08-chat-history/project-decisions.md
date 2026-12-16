@@ -201,3 +201,11 @@ This file records project-relevant decisions and milestones, not a verbatim expo
 - Preserve prompts, original files, source/license evidence, dates, versions, and meaningful revision history where available.
 - Unverified rights status must be marked **Needs review**; do not claim “copyright-free,” exclusive ownership, or legal clearance without evidence.
 - Policy document: `08-chat-history/ORIGINALITY-AND-RIGHTS-POLICY.md`.
+
+
+## 2026-12-16 — Bimo signature movement direction approved
+- User chose to combine all three Bimo movement styles contextually according to each story situation.
+- The three styles are: (1) miscalculation comedy, (2) new-idea discovery, and (3) playful robot action.
+- Do not force every movement into every scene; choose based on story purpose and combine styles only when transitions are motivated.
+- Written production guide: `assets/characters/BIMO-EXPRESSION-ACTION-GUIDE.md`.
+- Visual v2 guide stored in Dropbox at `/Milo Stickman Stories/Assets/characters/bimo-signature-movement-guide-v2.png`.
