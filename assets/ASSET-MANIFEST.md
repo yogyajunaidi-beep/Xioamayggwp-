@@ -146,3 +146,10 @@ Note: The attachments have a `.png` display filename, but their underlying file 
 - Visual concept draft created and uploaded to Dropbox: `/Milo Stickman Stories/Assets/locations/bimo-workshop-v1.png` (2,467,981 bytes).
 - Written environment bible committed: `05-world/locations/BIMO-WORKSHOP-ENVIRONMENT-BIBLE-v1.md`.
 - Detailed visual concept awaits user approval; GitHub binary upload remains pending.
+
+
+## Bimo Workshop visual design approved — 2026-12-16
+- User approved the Bimo Workshop environment concept board as the official recurring location reference v1.0.
+- Dropbox original: `/Milo Stickman Stories/Assets/locations/bimo-workshop-v1.png` (2,467,981 bytes; verified).
+- Written environment bible: `05-world/locations/BIMO-WORKSHOP-ENVIRONMENT-BIBLE-v1.md`.
+- GitHub binary image upload remains pending.
