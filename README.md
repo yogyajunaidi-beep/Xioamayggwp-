@@ -41,6 +41,9 @@ Build an original, internationally accessible short-form 3D animation brand led 
 - Procedural 3D model + animation (paused): blender/create_milo_scene.py
 - GitHub Actions Blender render workflow (paused): .github/workflows/blender-preview.yml
 
+## Originality & rights policy
+All Milo Stickman Stories assets must be created specifically for the project or have documented rights that clearly permit the intended commercial use. Unlicensed third-party works are not allowed. AI-generated assets require terms and resemblance review; AI output is not automatically exclusive, copyright-protected, or legally cleared. See `08-chat-history/ORIGINALITY-AND-RIGHTS-POLICY.md`.
+
 ## Production principles
 1. Preserve Milo's recognizable base design across episodes.
 2. Make stories understandable without spoken dialogue.
