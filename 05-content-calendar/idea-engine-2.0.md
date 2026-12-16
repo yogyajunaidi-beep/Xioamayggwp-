@@ -604,3 +604,18 @@ The generated reference set presents the selected House Concept 2 direction acro
 Continuity palette: blue as primary, yellow accents, white clean surfaces, warm wood, and gray details. Keep furniture placement, doors/windows, lighting, and proportions consistent between shots. Use the selected House Concept 2 layout as the current spatial reference.
 
 This is a generated visual guide, not a measured interior-design or architectural drawing. The exact floor plan, dimensions, and final room assets remain subject to review. The generated image is in the conversation; its binary asset has not been uploaded to GitHub.
+
+
+### Milo's House — Interior Reference Set Approved
+**Date:** 2026-12-16  
+**Status:** Approved visual direction for recurring interiors.
+
+The user approved the generated interior reference set as the recurring interior design direction for Milo's House:
+- Living room: blue sofa, yellow cushions, warm wood coffee table, TV console, plants, framed wall art, blue curtains.
+- Kitchen: blue cabinets, white surfaces, yellow refrigerator and dining chairs, compact stove, window and dining table.
+- Milo's bedroom: blue star-pattern bedding, desk and computer, shelving, trophies, rug, plants and blue curtains.
+- Bathroom: blue tile, shower enclosure, white toilet, blue vanity, round mirror and yellow towel.
+
+Continuity palette: blue primary, yellow accents, white, warm wood, gray details. Keep room arrangement, furniture placement, doors/windows, lighting, and proportions consistent across episodes. Treat this as the approved visual direction; exact measurements and technical floor plan remain illustrative and are not certified architectural specifications.
+
+The generated image remains in the conversation; its binary asset has not been uploaded to GitHub.
