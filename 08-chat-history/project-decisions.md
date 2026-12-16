@@ -304,3 +304,10 @@ This file records project-relevant decisions and milestones, not a verbatim expo
 - Written environment bible: `05-world/locations/SHOPS-AND-MARKET-STREET-ENVIRONMENT-BIBLE-v1.md`.
 - The broad location concept was previously approved; this detailed visual sheet awaits specific approval.
 - GitHub binary image upload remains pending.
+
+
+## 2026-12-16 — Shops and Market Street visual design approved
+- User approved the detailed shopping street and market visual sheet with “Cocok”.
+- Bakery, minimarket, tools/gadgets shop, bookshop, cafe, snack kiosk, clothing/accessories shop, daily market, and direct Town Square connection are now the official recurring location design v1.0.
+- Dropbox original verified at `/Milo Stickman Stories/Assets/locations/milo-shops-market-street-v1.png` (2,754,926 bytes).
+- GitHub environment bible updated; binary image upload to GitHub remains pending.
