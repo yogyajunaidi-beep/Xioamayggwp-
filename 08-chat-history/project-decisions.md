@@ -164,3 +164,12 @@ This file records project-relevant decisions and milestones, not a verbatim expo
 - Furniture and room details are provisional visual guidance, not final locked assets.
 - User approval of the interior reference set is still pending.
 - Binary image remains in the conversation and has not been uploaded to GitHub.
+
+
+## 2026-12-16 — Milo's House interior design approved
+- User approved the generated interior reference set as the recurring interior design direction.
+- Locked visual direction: blue primary, yellow accents, white, warm wood, gray details.
+- Room identities: living room with blue sofa/yellow cushions; kitchen with blue cabinets/yellow refrigerator; Milo's bedroom with blue star bedding/desk/trophies; bathroom with blue tile/blue vanity/round mirror.
+- Maintain consistent room arrangement, furniture, doors/windows, lighting, and proportions across episodes.
+- Exact measurements remain illustrative, not validated architectural specifications.
+- Binary image remains in the conversation and has not been uploaded to GitHub.
