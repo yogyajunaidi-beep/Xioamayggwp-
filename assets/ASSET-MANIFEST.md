@@ -85,3 +85,10 @@ Note: The attachments have a `.png` display filename, but their underlying file 
 - Official visual bible: `kiko-character-bible-v1.png` stored in Dropbox at `/Milo Stickman Stories/Assets/characters/`.
 - Initial concept draft remains archived and is marked superseded by the approved Character Bible.
 - GitHub binary upload for the visual bible remains pending.
+
+
+## Luma concept draft — 2026-12-16
+- User agreed to explore a soft, mysterious, luminous creature direction; the specific generated design remains unapproved.
+- Visual draft: `luma-character-concept-draft-v1.png`, uploaded to Dropbox at `/Milo Stickman Stories/Assets/characters/`.
+- Written draft: `assets/characters/LUMA-CHARACTER-CONCEPT-DRAFT.md` committed to GitHub.
+- Status: **Draft / awaiting user approval**. Do not mark as canonical until explicit approval of this specific design.
