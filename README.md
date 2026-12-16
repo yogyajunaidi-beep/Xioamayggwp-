@@ -33,6 +33,10 @@ Build an original, internationally accessible short-form 3D animation brand led 
 - Growth strategy: 06-growth-strategy/facebook-reels-strategy.md
 - Monetization: 07-monetization/monetization-readiness.md
 - Conversation archive: 08-chat-history/project-decisions.md
+- Blender Studio: 09-blender-studio/README.md
+- Android render guide: 09-blender-studio/ANDROID-GUIDE.md
+- Procedural 3D model + animation: blender/create_milo_scene.py
+- Manual GitHub Actions render: .github/workflows/blender-preview.yml
 
 ## Production principles
 1. Preserve Milo's recognizable base design across episodes.
@@ -43,7 +47,7 @@ Build an original, internationally accessible short-form 3D animation brand led 
 6. Track performance and adjust based on actual analytics rather than unsupported algorithm claims.
 
 ## Current status
-Brand direction and initial creative framework are documented. The first proposed episode is Episode 001 — The Mystery Box. Logo/profile/cover artwork has been conceptually generated in the conversation, but production-ready separated asset files have not yet been committed here.
+Brand direction and initial creative framework are documented. The user confirms the logo, Facebook profile photo, and cover are already installed on the Facebook page. The user supplied Milo's character reference image in chat. A first procedural Blender 3D interpretation, short motion test, Android instructions, and manual GitHub Actions render workflow have now been added. The reference image itself and finished brand image files have not yet been committed to this repository. Episode 001 — The Mystery Box remains in pre-production.
 
 ## How to continue
 Use LANJUT MILO to continue production, ARSIP MILO to update documentation, and STATUS MILO to review progress. This repository is the source-of-truth archive; it does not automatically synchronize future chat messages.
