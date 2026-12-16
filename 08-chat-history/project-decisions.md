@@ -112,3 +112,14 @@ This file records project-relevant decisions and milestones, not a verbatim expo
 - Global constraints: canonical Milo reference, exactly three hair tufts, identical Milo designs, transparent glass partition, vertical 9:16, dialogue-free 3D cartoon, stable character proportions and environment.
 - The assistant can prepare prompts and editing instructions but has not rendered video files. No clips are yet confirmed generated; no rough cut, export, or publication.
 - Next: run the seven prompts in an available AI video generator, then assemble and review continuity.
+
+
+## 2026-12-16 — Milo Universe core cast approved
+- User approved a recurring four-character ensemble: Milo, Bimo, Kiko, and Luma.
+- Milo remains the main protagonist; preserve canonical round white head, expressive eyes, black body/limbs, and three distinctive hair tufts.
+- Bimo: proposed best friend; smart, confident, helpful, but often miscalculates.
+- Kiko: proposed mischievous character; quick, inventive, often triggers chaos.
+- Luma: proposed mysterious character; quiet, clever, appears unexpectedly, brings surprises.
+- Supporting-character descriptions are approved starting concepts; their visual designs and detailed character bibles are not yet finalized.
+- Ensemble principle: introduce characters gradually; maintain dialogue-free global readability; Milo remains the clear lead.
+- Next: develop the supporting cast's visual identities, signature movement, strengths/flaws, and relationship dynamics.
