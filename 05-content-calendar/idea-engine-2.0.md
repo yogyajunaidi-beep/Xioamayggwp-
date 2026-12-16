@@ -589,3 +589,18 @@ Review the visual concept, then lock the top-down room arrangement and create se
 - Use image 2 as the current visual reference for further development: blue roof, white walls, yellow accents, warm wood, green landscaping, compact single-storey layout, and labeled living room, kitchen, Milo's bedroom, and bathroom.
 - Selection confirms the preferred concept image only; it does not validate the illustrative measurements or finalize a technical floor plan.
 - The image remains in the conversation and has not been uploaded as a binary asset to GitHub.
+
+
+### Milo's House — Interior Reference Set v1
+**Date:** 2026-12-16  
+**Status:** Initial interior concept generated; awaiting user approval before locking.
+
+The generated reference set presents the selected House Concept 2 direction across four interior views:
+- Living room: blue sofa, yellow cushions, warm wood coffee table, TV console, plants, framed wall art, blue curtains.
+- Kitchen: blue cabinets, white surfaces, yellow refrigerator and dining chairs, compact stove, window and dining table.
+- Milo's bedroom: blue star-pattern bedding, desk and computer, shelving, trophies, round/blue rug, plants and blue curtains.
+- Bathroom: blue tile, shower enclosure, white toilet, blue vanity, round mirror and yellow towel.
+
+Continuity palette: blue as primary, yellow accents, white clean surfaces, warm wood, and gray details. Keep furniture placement, doors/windows, lighting, and proportions consistent between shots. Use the selected House Concept 2 layout as the current spatial reference.
+
+This is a generated visual guide, not a measured interior-design or architectural drawing. The exact floor plan, dimensions, and final room assets remain subject to review. The generated image is in the conversation; its binary asset has not been uploaded to GitHub.
