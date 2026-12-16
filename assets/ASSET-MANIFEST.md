@@ -172,3 +172,10 @@ Note: The attachments have a `.png` display filename, but their underlying file 
 - Visual sheet uploaded and verified in Dropbox: `/Milo Stickman Stories/Assets/locations/milo-shops-market-street-v1.png` (2,754,926 bytes).
 - Written environment bible committed: `05-world/locations/SHOPS-AND-MARKET-STREET-ENVIRONMENT-BIBLE-v1.md`.
 - Detailed visual sheet awaits specific user approval; GitHub binary image upload remains pending.
+
+
+## Shops and Market Street visual design approved — 2026-12-16
+- User approved the detailed Shops and Market Street visual sheet as the official recurring location reference v1.0.
+- Dropbox original: `/Milo Stickman Stories/Assets/locations/milo-shops-market-street-v1.png` (2,754,926 bytes; verified).
+- Written environment bible: `05-world/locations/SHOPS-AND-MARKET-STREET-ENVIRONMENT-BIBLE-v1.md`.
+- GitHub binary image upload remains pending.
