@@ -56,3 +56,10 @@ Note: The attachments have a `.png` display filename, but their underlying file 
 - Original approved concept image is stored in Dropbox at `/Milo Stickman Stories/Assets/characters/bimo-character-bible-v1.png`.
 - Generated supporting turnaround reference is stored in Dropbox at `/Milo Stickman Stories/Assets/characters/bimo-official-turnaround-v1.png`.
 - Both image binaries remain pending GitHub upload; do not mark them as uploaded there.
+
+
+## Bimo expression and action guide — 2026-12-16
+- Visual sheet: `bimo-expression-action-guide-v1.png` stored in Dropbox at `/Milo Stickman Stories/Assets/characters/`.
+- Written production guide: `assets/characters/BIMO-EXPRESSION-ACTION-GUIDE.md` committed to GitHub.
+- Visual sheet GitHub binary upload remains pending.
+- Expression/action guide status: production reference draft pending user review.
