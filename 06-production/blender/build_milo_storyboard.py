@@ -98,7 +98,7 @@ area("Warm_Key",(2,-5,7),1300,5)
 area("Soft_Fill",(-4,-3,4),850,4)
 area("Rim_Light",(1,3,6),1100,3)
 
-# Storyboard timing: 0-8, 8-16, 16-24, 24-35 seconds.
+# Final edit timing: 0-8, 8-16, 16-24, 24-30 seconds.
 # Keyframed pose beats are deliberately simple, editable blocking animation.
 def pose_key(rig, frame, bone, rot):
     p=rig.pose.bones.get(bone)
@@ -107,7 +107,7 @@ def pose_key(rig, frame, bone, rot):
         p.keyframe_insert(data_path="rotation_euler",frame=frame,group=bone)
 
 for rig in (original_rig,duplicate_rig):
-    for frame in (1,240,480,720,1050):
+    for frame in (1,240,480,720,900):
         rig.rotation_euler.z=0
         rig.keyframe_insert(data_path="rotation_euler",frame=frame)
     for bone in ("head","spine","arm.L","arm.R"):
@@ -120,7 +120,7 @@ for rig in (original_rig,duplicate_rig):
         pose_key(rig,660,bone,(0,0,radians(-22 if rig==original_rig else 22)))
         pose_key(rig,720,bone,(0,0,0))
         pose_key(rig,810,bone,(0,0,radians(10)))
-        pose_key(rig,1050,bone,(0,0,0))
+        pose_key(rig,900,bone,(0,0,0))
 
 # Keep both character actions on the authored storyboard timing.
 # Keep Blender's default Bezier interpolation for the authored keyframes.
