@@ -450,3 +450,46 @@ Both Milos face each other across the same glass partition. Original Milo points
 
 ### Production status
 Prompt pack complete. All seven clips remain **not rendered**. Rough cut, sound mix, final export, and publication remain pending.
+
+
+# Milo Universe — Character Bible v1 (Core Cast)
+**Date:** 2026-12-16  
+**Status:** Core cast concept approved; visual designs and character assets not yet finalized.
+
+## Canonical core cast
+The user approved four recurring characters for the Milo Universe.
+
+### Milo — Main protagonist
+- Role: central lead and audience point of view.
+- Personality: funny, innocent, curious, emotional, clumsy, creative, lovable.
+- Visual identity remains locked to the user's canonical reference: round white head, large expressive eyes, black body and limbs, exactly three distinctive hair tufts.
+- Story function: initiates goals, discovers problems, and drives visual comedy and emotional turns.
+
+### Bimo — Best friend
+- Proposed personality: smart, confident, helpful, but often miscalculates.
+- Story function: practical counterpoint to Milo; can help solve problems or accidentally complicate them.
+- Visual identity: concept only; not finalized.
+
+### Kiko — Mischief-maker
+- Proposed personality: mischievous, quick, full of ideas, often triggers chaos.
+- Story function: instigator, playful rival, or catalyst for escalating comic situations.
+- Visual identity: concept only; not finalized.
+
+### Luma — Mysterious character
+- Proposed personality: quiet, clever, appears unexpectedly, brings surprises.
+- Story function: mystery catalyst, unexpected helper, or source of a reveal.
+- Visual identity: concept only; not finalized.
+
+## Ensemble rules
+- Milo remains the unmistakable lead; supporting characters must not dilute his identity.
+- Each character needs a distinct silhouette, palette, movement style, facial-expression vocabulary, strengths, flaws, and relationship dynamics.
+- Introduce supporting characters gradually; not every episode needs the full cast.
+- Keep stories readable without dialogue through action, expression, staging, and sound.
+- Treat the personalities above as approved starting concepts; refine only through deliberate user-approved decisions.
+
+## Outstanding Character Bible work
+1. Finalize Bimo, Kiko, and Luma visual designs without altering canonical Milo.
+2. Define each character's signature movement, expressions, strengths, weaknesses, and recurring comic behavior.
+3. Define relationship dynamics and boundaries (friend, rival, mystery ally).
+4. Create reference sheets and reusable asset prompts.
+5. Test readability in simple dialogue-free scenes before locking final designs.
