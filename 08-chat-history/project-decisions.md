@@ -336,3 +336,11 @@ This file records project-relevant decisions and milestones, not a verbatim expo
 - Every scene card includes timed action, camera direction, ready-to-use Flow visual prompt, music and SFX cues, and edit notes.
 - Added master music brief, complete SFX cue list, global negative prompt, continuity checks, and final assembly/export checklist.
 - The previous 12-panel storyboard image is retained as a planning draft only; the four scene cards are the production plan.
+
+
+## 2026-12-16 — Permanent storyboard production standard
+- User approved the rule that every Milo Stickman Stories storyboard must be a complete production package before any scene enters Google Flow.
+- Every scene must specify: duration within the tool's per-scene limit, action and timing, character/reference continuity, camera direction, ready-to-use visual prompt, music, timestamped sound effects, and editing/transition notes.
+- Storyboard must also include a master audio cue sheet, global negative prompt, continuity/QA checklist, and final assembly/export requirements.
+- For N13, use four Flow clips up to 8 seconds each; trim the fourth clip to 6 seconds for a 30-second final edit.
+- This standard applies to future episodes too. Verify the current generation tool's duration limit before preparing each new storyboard; do not assume every tool has the same limit.
