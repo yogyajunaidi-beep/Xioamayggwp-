@@ -399,3 +399,12 @@ Scores are editorial estimates, not predictions of reach or virality.
 
 ## Status and next action
 N13 is at storyboard stage only. Next: create a locked visual reference for the second Milo, generate shot assets, assemble a rough cut, and review continuity before publishing. Do not mark produced or published until confirmed.
+
+
+## Visual reference asset — Milo and Milo Kedua
+- Generated a character reference board on 2026-12-16; it is available in this conversation, but its binary file has not been uploaded to the repository.
+- Milo and Milo Kedua must be identical in design, proportions, colors, head shape, eyes, and three distinctive hair tufts. Differentiate only by screen position, expression, and movement timing.
+- Reveal composition: Milo in front of a transparent glass partition; Milo Kedua physically behind it. Keep the glass edge visible.
+- Expression set: happy, confused, suspicious, surprised, panicked, annoyed, strained, delayed/awkward, laughing.
+- The generated board is a guide, not a replacement for the user's canonical Milo reference image.
+- Next: generate seven shot assets using the same character reference, then assemble and inspect continuity.
