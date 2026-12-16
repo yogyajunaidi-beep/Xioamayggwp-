@@ -3,7 +3,7 @@ Storyboard build: Milo — The Mirror's Delay (N13), v3.0.
 Blender-only render path; no Google Flow dependency.
 Creates a vertical 30-second MP4 and editable .blend project.
 """
-import bpy, os, runpy
+import bpy, os, runpy, subprocess, shutil
 from mathutils import Vector
 from math import radians
 
@@ -131,12 +131,24 @@ scene.render.filepath=os.path.join(out,"milo_mirrors_delay_preview.png")
 bpy.ops.wm.save_as_mainfile(filepath=os.path.join(out,"milo_mirrors_delay_storyboard.blend"))
 bpy.ops.render.render(write_still=True)
 
-# MP4 H.264 render for WhatsApp sharing.
-scene.render.image_settings.file_format="FFMPEG"
-scene.render.ffmpeg.format="MPEG4"
-scene.render.ffmpeg.codec="H264"
-scene.render.ffmpeg.constant_rate_factor="MEDIUM"
-scene.render.ffmpeg.ffmpeg_preset="GOOD"
-scene.render.filepath=os.path.join(out,"milo_the_mirrors_delay_whatsapp.mp4")
+# Blender 5 no longer exposes FFMPEG as an image file format.
+# Render numbered PNG frames, then encode an H.264 MP4 with system FFmpeg.
+ffmpeg = shutil.which("ffmpeg")
+if not ffmpeg:
+    raise RuntimeError("FFmpeg executable not found; install ffmpeg in the workflow.")
+frames_dir = os.path.join(out, "milo_frames")
+os.makedirs(frames_dir, exist_ok=True)
+scene.render.image_settings.file_format = "PNG"
+scene.render.image_settings.color_mode = "RGB"
+scene.render.filepath = os.path.join(frames_dir, "frame_")
 bpy.ops.render.render(animation=True)
-print("STORYBOARD_MP4="+scene.render.filepath)
+mp4_path = os.path.join(out, "milo_the_mirrors_delay_whatsapp.mp4")
+subprocess.run([
+    ffmpeg, "-y", "-framerate", str(scene.render.fps),
+    "-i", os.path.join(frames_dir, "frame_%04d.png"),
+    "-c:v", "libx264", "-preset", "medium", "-crf", "20",
+    "-pix_fmt", "yuv420p", "-movflags", "+faststart", mp4_path
+], check=True)
+if not os.path.isfile(mp4_path) or os.path.getsize(mp4_path) == 0:
+    raise RuntimeError("FFmpeg did not produce a non-empty MP4.")
+print("STORYBOARD_MP4=" + mp4_path)
