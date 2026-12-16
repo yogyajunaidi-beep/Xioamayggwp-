@@ -125,3 +125,7 @@ The user approved all four proposed location concepts on 2026-12-16. This approv
 - Milo's House concept and interior reference: user-selected Concept 2 image stored in project conversation; Dropbox/GitHub binary status should be checked separately before production.
 - House asset folder: `assets/locations/milo-house/`.
 - This document is a world framework; it does not claim proposed locations have approved visual designs.
+
+
+## Geographic layout
+The five approved recurring locations are consolidated in `05-world/MILO-WORLD-GEOGRAPHIC-MAP-v1.md`. The map establishes a proposed spatial relationship and approximate fictional walking times; it is a continuity aid, not a measured navigation map.
