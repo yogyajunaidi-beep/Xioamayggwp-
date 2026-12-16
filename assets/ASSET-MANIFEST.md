@@ -166,3 +166,9 @@ Note: The attachments have a `.png` display filename, but their underlying file 
 - Dropbox original: `/Milo Stickman Stories/Assets/locations/milo-town-square-park-v1.png` (2,830,535 bytes; verified).
 - Written environment bible: `05-world/locations/TOWN-SQUARE-AND-PARK-ENVIRONMENT-BIBLE-v1.md`.
 - GitHub binary image upload remains pending.
+
+
+## Shops and Market Street Environment Bible v1.0 — 2026-12-16
+- Visual sheet uploaded and verified in Dropbox: `/Milo Stickman Stories/Assets/locations/milo-shops-market-street-v1.png` (2,754,926 bytes).
+- Written environment bible committed: `05-world/locations/SHOPS-AND-MARKET-STREET-ENVIRONMENT-BIBLE-v1.md`.
+- Detailed visual sheet awaits specific user approval; GitHub binary image upload remains pending.
