@@ -328,3 +328,11 @@ This file records project-relevant decisions and milestones, not a verbatim expo
 - Original map uploaded and verified in Dropbox at `/Milo Stickman Stories/Assets/locations/milo-world-geographic-map-v1.png` (3,107,237 bytes).
 - Written map bible: `05-world/MILO-WORLD-GEOGRAPHIC-MAP-v1.md`.
 - GitHub binary image upload remains pending.
+
+
+## 2026-12-16 — N13 storyboard adapted to Google Flow limit
+- User clarified Google Flow provides up to 8 seconds per scene and requested that sound effects and all production requirements be specified in the storyboard.
+- Revised N13 production storyboard to v3.0 content: four Flow clips, each 8 seconds maximum; final edit is 30 seconds by trimming the fourth 8-second generation to 6 seconds.
+- Every scene card includes timed action, camera direction, ready-to-use Flow visual prompt, music and SFX cues, and edit notes.
+- Added master music brief, complete SFX cue list, global negative prompt, continuity checks, and final assembly/export checklist.
+- The previous 12-panel storyboard image is retained as a planning draft only; the four scene cards are the production plan.
