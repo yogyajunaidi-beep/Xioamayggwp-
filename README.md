@@ -11,10 +11,12 @@ Build an original, internationally accessible short-form 3D animation brand led 
 
 ## Locked creative direction
 - Audience: International / global.
-- Genre: Comedy, everyday-life stories, unexpected twists.
-- Production: AI-generated images plus AI video.
+- Primary genre: Comedy.
+- Supporting elements: Mystery and plot twists, adventure, friendship, and emotion.
+- Production: AI-generated images plus AI video; practical Android-friendly workflow preferred.
 - Animation style: 3D cinematic cartoon.
 - Story format: No dialogue; visual storytelling.
+- Initial test duration: 20–45 seconds.
 - Business objective: Build a durable character-led content brand and pursue monetization in policy-compliant ways.
 
 ## Brand identity
@@ -30,13 +32,14 @@ Build an original, internationally accessible short-form 3D animation brand led 
 - AI prompts: 03-ai-prompts/master-character-prompt.md
 - Video production: 04-video-production/README.md
 - Content calendar: 05-content-calendar/90-day-roadmap.md
+- Idea Engine 2.0 and initial 10-idea bank: 05-content-calendar/idea-engine-2.0.md
 - Growth strategy: 06-growth-strategy/facebook-reels-strategy.md
 - Monetization: 07-monetization/monetization-readiness.md
 - Conversation archive: 08-chat-history/project-decisions.md
-- Blender Studio: 09-blender-studio/README.md
-- Android render guide: 09-blender-studio/ANDROID-GUIDE.md
-- Procedural 3D model + animation: blender/create_milo_scene.py
-- Manual GitHub Actions render: .github/workflows/blender-preview.yml
+- Blender Studio (paused): 09-blender-studio/README.md
+- Android render guide (paused): 09-blender-studio/ANDROID-GUIDE.md
+- Procedural 3D model + animation (paused): blender/create_milo_scene.py
+- GitHub Actions Blender render workflow (paused): .github/workflows/blender-preview.yml
 
 ## Production principles
 1. Preserve Milo's recognizable base design across episodes.
@@ -45,9 +48,10 @@ Build an original, internationally accessible short-form 3D animation brand led 
 4. Use music, sound effects, fonts, and other assets only when usage rights permit.
 5. Review platform policies and monetization eligibility in the current account dashboard; never assume a view or follower threshold guarantees acceptance.
 6. Track performance and adjust based on actual analytics rather than unsupported algorithm claims.
+7. Use the Idea Engine registry to prevent repeated premises and punchlines.
 
 ## Current status
-Brand direction and initial creative framework are documented. The user confirms the logo, Facebook profile photo, and cover are already installed on the Facebook page. The user supplied Milo's character reference image in chat. A first procedural Blender 3D interpretation, short motion test, Android instructions, and manual GitHub Actions render workflow have now been added. The reference image itself and finished brand image files have not yet been committed to this repository. Episode 001 — The Mystery Box remains in pre-production.
+Brand direction and initial creative framework are documented. The user confirms the logo, Facebook profile photo, and cover are already installed on the Facebook page. The user supplied Milo's character reference image in chat. Blender Studio work is paused by user decision; its files remain archived but are not the active production path. Episode 001 — The Mystery Box remains a concept in pre-production. Milo Idea Engine 2.0 and its initial comedy idea bank are documented; the ten concepts are not yet produced or published.
 
 ## How to continue
 Use LANJUT MILO to continue production, ARSIP MILO to update documentation, and STATUS MILO to review progress. This repository is the source-of-truth archive; it does not automatically synchronize future chat messages.
