@@ -122,3 +122,9 @@ Note: The attachments have a `.png` display filename, but their underlying file 
 - Generated the visual master character sheet for approved Milo v2.0.
 - Dropbox file: `/Milo Stickman Stories/Assets/characters/milo-master-character-sheet-v2.png` (2,170,129 bytes; upload completed and verified).
 - GitHub binary upload remains pending; do not claim the image itself is present in GitHub.
+
+
+## Milo Universe Character Interaction Guide v1.0 — 2026-12-16
+- Written guide created: `02-character/CHARACTER-INTERACTION-GUIDE-v1.md`.
+- Defines ensemble roles, pair dynamics, group choreography, screen-time principles, dialogue-free visual communication, continuity, and production checklist.
+- Status: reusable production guideline; scene-specific choreography remains episode-dependent.
