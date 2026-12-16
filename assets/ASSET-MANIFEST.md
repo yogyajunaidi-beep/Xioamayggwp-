@@ -116,3 +116,9 @@ Note: The attachments have a `.png` display filename, but their underlying file 
 - N13 storyboard v2.0 created: `04-storyboards/N13-THE-MIRRORS-DELAY-STORYBOARD-v2.md`.
 - All three documents use the approved Milo v2.0 design: exactly three hair tufts, red scarf, brown star satchel, white gloves, red-white sneakers, black stickman body, round white head.
 - Existing storyboard visual image is not yet updated; it must be regenerated with Milo v2.0 before use as a matching visual reference.
+
+
+## Milo Master Character Sheet v2.0 — 2026-12-16
+- Generated the visual master character sheet for approved Milo v2.0.
+- Dropbox file: `/Milo Stickman Stories/Assets/characters/milo-master-character-sheet-v2.png` (2,170,129 bytes; upload completed and verified).
+- GitHub binary upload remains pending; do not claim the image itself is present in GitHub.
