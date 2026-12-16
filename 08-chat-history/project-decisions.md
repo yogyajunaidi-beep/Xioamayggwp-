@@ -66,3 +66,13 @@ This file records project-relevant decisions and milestones, not a verbatim expo
 3. Preserve the original character reference image in 02-character/assets/ when it can be uploaded.
 4. Start publishing and log real performance data.
 5. Review monetization eligibility in the Facebook Professional Dashboard when the account has sufficient activity.
+
+## 2026-12-16 — Milo Idea Engine 3.0 approved
+- User selected maximum development of Milo Idea Engine 3.0 and approved trend and competitor research.
+- Approved architecture: Audience & Trend Radar; Competitor Pattern Lab; Audience Need & Emotion Map; Originality Engine; Hook Laboratory; Story & Comedy Engine; Production Feasibility Gate; Performance Learning Loop.
+- New scoring rubric: hook clarity 15, curiosity/comprehension 15, comedy/emotional recognition 15, twist/payoff 15, originality 15, global dialogue-free readability 10, production feasibility 10, series potential 5.
+- Competitor learning references: Alan Becker (character/world consistency and serialized stick-figure storytelling), Zack D. Films (curiosity-led 3D short-form structure), Pencilmation (wordless slapstick and physical timing). Study patterns only; do not copy protected creative expression.
+- Initial market scan and source caveats are documented in the Idea Engine 3.0 section appended to 05-content-calendar/idea-engine-2.0.md.
+- Research distinction: Instagram and YouTube evidence is not proof of Facebook Reels performance. Public views do not reveal private retention or share metrics. Platform-specific results must be measured separately.
+- This is a documented design blueprint, not a claim that automated trend monitoring has been deployed.
+- Next actions: create competitor observation and trend scan templates; generate a new original idea batch; choose three diverse concepts for a small Facebook Reels test; learn from actual account insights.
