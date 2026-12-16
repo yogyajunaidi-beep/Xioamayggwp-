@@ -289,3 +289,10 @@ This file records project-relevant decisions and milestones, not a verbatim expo
 - Written environment bible: `05-world/locations/TOWN-SQUARE-AND-PARK-ENVIRONMENT-BIBLE-v1.md`.
 - The broad location concept was previously approved; this detailed visual sheet awaits specific approval.
 - GitHub binary image upload remains pending.
+
+
+## 2026-12-16 — Town Square and Park visual design approved
+- User approved the detailed park and town square visual sheet with “Cocok”.
+- The star gate, central star fountain, clock tower, covered stage, playground, rest area, kiosk, flower gardens, and paths are now the official recurring location design v1.0.
+- Dropbox original verified at `/Milo Stickman Stories/Assets/locations/milo-town-square-park-v1.png` (2,830,535 bytes).
+- GitHub environment bible updated; binary image upload to GitHub remains pending.
