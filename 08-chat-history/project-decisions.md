@@ -267,3 +267,10 @@ This file records project-relevant decisions and milestones, not a verbatim expo
 - Milo's House Concept 2 and the four-room interior direction remain user-approved.
 - Town Square/Park, Shops/Market Street, Bimo's Workshop, and Secret Corners/Hidden Places are proposed recurring locations, not approved canon yet.
 - GitHub file: `05-world/MILO-WORLD-BIBLE-v1.md`.
+
+
+## 2026-12-16 — All Milo World location concepts approved
+- User explicitly approved all proposed location concepts in Milo World Bible v1.0.
+- Approved: Town Square and Park; Shops and Market Street; Bimo's Workshop; Secret Corners and Hidden Places.
+- Approval is for the concept direction and story role. Detailed environment visual sheets, floor layouts, props, and camera references are still pending development.
+- Updated `05-world/MILO-WORLD-BIBLE-v1.md` and asset manifest.
