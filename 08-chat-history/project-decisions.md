@@ -86,3 +86,13 @@ This file records project-relevant decisions and milestones, not a verbatim expo
 - Added 30 new original concept proposals N01–N30 to the Idea Engine archive. These are ideas only, not produced or published.
 - First shortlist for hook testing/storyboard: N13 The Mirror's Delay (93), N04 The Self-Folding Laundry (92), N11 The Remote Control Mix-Up (92), N20 The Sneaky Paintbrush (92), N29 The Copycat Footprints (92). Scores are editorial estimates, not forecasts.
 - Next: develop one selected concept with five hook alternatives and a shot-by-shot storyboard, then plan a small production test.
+
+
+## 2026-12-16 — N13 The Mirror's Delay selected and storyboarded
+- User confirmed proceeding with N13 The Mirror's Delay from the Idea Engine 3.0 shortlist.
+- Five hook alternatives were developed; selected opening is The Wrong Smile (Milo smiles, the figure behind the glass frowns).
+- Storyboard v1 is 30 seconds, dialogue-free, vertical 9:16: hook; delayed hand test; incorrect nod test; left/right escalation; second Milo bumps the glass; lateral camera reveal shows a copycat behind a transparent panel; final nose-pointing gag.
+- Production simplification: use a transparent glass partition and two consistent Milo characters rather than complex mirror/reflection simulation.
+- Idea Engine 3.0 editorial score: 92/100 (hook 14, curiosity/comprehension 14, comedy/emotion 14, payoff 14, originality 13, global readability 10, feasibility 8, series potential 5). This is a creative estimate, not a performance forecast.
+- Status remains storyboard / pre-production. It is not produced or published.
+- Next: create the second-Milo visual reference, generate shot assets, assemble a rough cut, and check continuity before release.
