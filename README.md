@@ -32,7 +32,7 @@ Build an original, internationally accessible short-form 3D animation brand led 
 - AI prompts: 03-ai-prompts/master-character-prompt.md
 - Video production: 04-video-production/README.md
 - Content calendar: 05-content-calendar/90-day-roadmap.md
-- Idea Engine 2.0 + approved Idea Engine 3.0 blueprint, research snapshot, and initial 10-idea bank: 05-content-calendar/idea-engine-2.0.md
+- Idea Engine 2.0 + Idea Engine 3.0 blueprint, competitor intelligence database, and 40 concept proposals: 05-content-calendar/idea-engine-2.0.md
 - Growth strategy: 06-growth-strategy/facebook-reels-strategy.md
 - Monetization: 07-monetization/monetization-readiness.md
 - Conversation archive: 08-chat-history/project-decisions.md
