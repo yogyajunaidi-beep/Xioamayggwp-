@@ -23,3 +23,15 @@
 - [ ] Retrieve/export missing Kiko and Luma concepts.
 - [ ] Verify every uploaded file by opening its GitHub URL.
 - [ ] Update this manifest from “binary pending” only after verification.
+
+
+## Standing archive rule
+Any image, video, audio, document, editable project, or other file explicitly approved/agreed for Milo Universe must be uploaded as its original file to the appropriate folder and listed here. A text description or chat preview is not a substitute for the binary. Verify the GitHub file path before marking it uploaded. If inaccessible, retain status **pending** and state the blocker.
+
+## Additional media folders
+- `videos/working/` — source clips and drafts.
+- `videos/final/` — approved final videos.
+- `audio/music/` — approved music.
+- `audio/sfx/` — approved sound effects.
+- `project-files/` — editable source project files.
+- `documents/` — supporting documents and production paperwork.
