@@ -253,3 +253,10 @@ This file records project-relevant decisions and milestones, not a verbatim expo
 - Generated a visual master character sheet for the approved Milo v2.0 design.
 - The visual asset was uploaded and verified in Dropbox at `/Milo Stickman Stories/Assets/characters/milo-master-character-sheet-v2.png`.
 - GitHub manifest records the asset; GitHub binary upload remains pending.
+
+
+## 2026-12-16 — Milo Universe Character Interaction Guide v1.0
+- Created a production guide for interactions among Milo v2.0, Bimo, Kiko, and Luma.
+- Milo remains protagonist and audience anchor; Bimo is practical thinker/inventor; Kiko is playful catalyst; Luma is quiet clue-giver.
+- Defines pair dynamics, flexible four-character choreography, screen-time/story ownership, dialogue-free visual communication, continuity and safety checks.
+- GitHub file: `02-character/CHARACTER-INTERACTION-GUIDE-v1.md`.
