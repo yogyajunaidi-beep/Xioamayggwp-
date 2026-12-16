@@ -140,3 +140,9 @@ Note: The attachments have a `.png` display filename, but their underlying file 
 - User approved all four proposed concepts: Town Square and Park; Shops and Market Street; Bimo's Workshop; Secret Corners and Hidden Places.
 - Approval covers concept direction and story role. Detailed environment sheets, layouts, props, and camera references remain to be developed.
 - Updated `05-world/MILO-WORLD-BIBLE-v1.md` to record approval status.
+
+
+## Bimo Workshop Environment Bible v1.0 — 2026-12-16
+- Visual concept draft created and uploaded to Dropbox: `/Milo Stickman Stories/Assets/locations/bimo-workshop-v1.png` (2,467,981 bytes).
+- Written environment bible committed: `05-world/locations/BIMO-WORKSHOP-ENVIRONMENT-BIBLE-v1.md`.
+- Detailed visual concept awaits user approval; GitHub binary upload remains pending.
