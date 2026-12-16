@@ -155,3 +155,12 @@ This file records project-relevant decisions and milestones, not a verbatim expo
 - Continue using its blue-roof, white-wall, yellow-accent visual direction and four-room layout as the current reference.
 - Room dimensions remain illustrative; technical floor plan is not finalized.
 - Binary image asset has not been uploaded to GitHub.
+
+
+## 2026-12-16 — Milo's House interior reference set generated
+- Generated an initial interior reference set aligned to selected House Concept 2.
+- Views include living room, kitchen, Milo's bedroom, and bathroom.
+- Continuity palette: blue primary, yellow accents, white, warm wood, gray details.
+- Furniture and room details are provisional visual guidance, not final locked assets.
+- User approval of the interior reference set is still pending.
+- Binary image remains in the conversation and has not been uploaded to GitHub.
