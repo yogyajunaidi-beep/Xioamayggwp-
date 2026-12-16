@@ -2,6 +2,11 @@ name: Milo Blender Preview
 
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'blender/**'
+      - '.github/workflows/blender-preview.yml'
 
 permissions:
   contents: read
