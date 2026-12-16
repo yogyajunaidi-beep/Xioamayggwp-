@@ -182,3 +182,12 @@ This file records project-relevant decisions and milestones, not a verbatim expo
 - Expression/action set and color palette are provisional.
 - User approval is pending; do not treat the visual design as canon until explicitly approved.
 - Generated image is present in the conversation; binary asset has not been uploaded to GitHub.
+
+
+## 2026-12-16 — Mandatory GitHub archive rule for all approved files
+- User explicitly instructed that every agreed/approved file must be added to the GitHub repository, regardless of type: images, videos, audio, documents, editable project files, and other production assets.
+- Store original binaries in organized folders; update the asset manifest; verify each exact GitHub file path before reporting success.
+- Text notes, filenames, previews, or links to conversation images do not count as binary uploads.
+- If an original asset is inaccessible or upload fails, label it pending and report the blocker honestly.
+- Drafts remain separate from approved/canonical assets.
+- Never upload secrets or credentials.
