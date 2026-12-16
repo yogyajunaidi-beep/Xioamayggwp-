@@ -1,6 +1,6 @@
 # Town Square and Park — Environment Bible v1.0
 
-**Status:** Visual concept approved for development by user on 2026-12-16; this design sheet is the proposed recurring visual reference pending specific user review.  
+**Status:** Detailed visual design approved by the user on 2026-12-16; official recurring Milo World location reference v1.0.  
 **World:** Milo Stickman Stories  
 **Role:** Public gathering place for play, friendship, chance encounters, visual comedy, and the beginning of adventures.  
 **Visual asset:** Dropbox `/Milo Stickman Stories/Assets/locations/milo-town-square-park-v1.png`.
