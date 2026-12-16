@@ -34,6 +34,14 @@
 - Anti-repetition registry is required; do not repeat produced concepts or near-identical premises.
 - Initial ten comedy concepts are archived in 05-content-calendar/idea-engine-2.0.md. They are ideas only, not produced or published.
 
+## 2026-12-16 — Milo Idea Engine 3.0 direction approved
+- User approved maximum development of Idea Engine 3.0 and inclusion of external trend/competitor research.
+- Add a Trend & Competitor Radar, Comedy Intelligence, Originality Filter, Hook Laboratory, Story & Twist Engine, Quality & Feasibility Filter, Production Pipeline, and Performance Learning.
+- Use research to identify high-level creative mechanisms; do not copy creators' footage, scripts, characters, scenes, or branding.
+- Clearly distinguish platform-specific research from Milo's own Facebook performance data.
+- Validate hypotheses through actual published Reel analytics; do not promise virality.
+- Full system specification and initial research notes are in 05-content-calendar/idea-engine-3.0.md.
+
 ## 2026-12-16 — Blender paused
 - User explicitly chose to skip the Blender topic for now.
 - Blender Studio files remain in the repository as archived work; do not treat Blender as the active production path unless the user reopens it.
