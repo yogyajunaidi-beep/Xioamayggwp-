@@ -179,3 +179,10 @@ Note: The attachments have a `.png` display filename, but their underlying file 
 - Dropbox original: `/Milo Stickman Stories/Assets/locations/milo-shops-market-street-v1.png` (2,754,926 bytes; verified).
 - Written environment bible: `05-world/locations/SHOPS-AND-MARKET-STREET-ENVIRONMENT-BIBLE-v1.md`.
 - GitHub binary image upload remains pending.
+
+
+## Luma's Secret Corner visual design approved — 2026-12-16
+- User approved the detailed visual sheet as the official recurring location reference v1.0.
+- Dropbox original: `/Milo Stickman Stories/Assets/locations/luma-secret-corner-v1.png` (2,917,186 bytes; upload completed and verified).
+- Written environment bible: `05-world/locations/LUMA-SECRET-CORNER-ENVIRONMENT-BIBLE-v1.md`.
+- GitHub binary image upload remains pending.
