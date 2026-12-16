@@ -28,6 +28,14 @@ jobs:
           mkdir -p build
           blender --background --python 06-production/blender/build_milo_storyboard.py
 
+      - name: Verify rendered files
+        run: |
+          echo "Build directory contents:"
+          ls -lah build || true
+          test -s build/milo_mirrors_delay_storyboard.blend
+          test -s build/milo_mirrors_delay_preview.png
+          test -s build/milo_the_mirrors_delay_whatsapp.mp4
+
       - name: Upload Blender outputs
         uses: actions/upload-artifact@v4
         with:
