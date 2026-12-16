@@ -38,11 +38,16 @@
 - User explicitly chose to skip the Blender topic for now.
 - Blender Studio files remain in the repository as archived work; do not treat Blender as the active production path unless the user reopens it.
 
-## 2026-12-16 — GitHub archive
+## 2026-12-16 — GitHub archive and maintenance rule
 - Connected GitHub account: yogyajunaidi-beep.
 - Selected repository: yogyajunaidi-beep/Xioamayggwp-.
 - Repository is public and default branch is main at the time it was inspected.
-- User selected this existing repository for the Milo project archive.
+- User selected this existing repository as the Milo project archive.
+- **User instruction:** every important project development must be updated to GitHub.
+- When a material decision, approved strategy, new idea batch, script/storyboard, production milestone, tool/workflow change, publishing result, analytics insight, or monetization update occurs, deliberately commit the relevant documentation to GitHub.
+- Keep README, project decisions, idea bank, roadmap, production status, and next actions consistent when applicable.
+- Do not claim automatic per-message synchronization. Updates are performed by deliberate GitHub commits when important changes occur.
+- At the end of a substantial work session, check whether the important outcomes and current next action have been archived.
 
 ## Conversation archive scope
 This file records project-relevant decisions and milestones, not a verbatim export of every message. Future sessions should append dated decisions, deliverables, asset locations, production status, analytics, and next actions. GitHub does not automatically synchronize future chat messages; updates must be committed deliberately.
