@@ -44,7 +44,9 @@ Production continuity:
 - Keep the house's blue/white/yellow identity recognizable from exterior to interior.
 
 ### 3.2 Town Square and Park
-**Status:** Concept approved by the user on 2026-12-16; detailed visual reference still to be developed.  
+**Status:** Concept approved by the user on 2026-12-16; detailed visual reference still to be developed.
+
+Detailed environment design proposal: `05-world/locations/TOWN-SQUARE-AND-PARK-ENVIRONMENT-BIBLE-v1.md`. The visual sheet is stored in Dropbox and awaits specific approval.  
 **Role:** Public gathering place for play, friendship, chance encounters, and physical comedy.
 
 Proposed visual elements:
