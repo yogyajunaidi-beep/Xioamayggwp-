@@ -140,3 +140,11 @@ This file records project-relevant decisions and milestones, not a verbatim expo
 - This approves the design direction only; exact floor plan, room colors, furniture, dimensions, and final visual reference remain pending.
 - Design requirements: clear staging for vertical 9:16, uncluttered backgrounds, consistent room layout across episodes, and open space for visual comedy.
 - Next: prepare a floor plan and matching room reference views for review.
+
+
+## 2026-12-16 — Milo's House preliminary floor plan concept
+- User approved proceeding with a floor-plan design for Milo's house.
+- A preliminary 3D isometric infographic concept was generated, showing a compact single-storey home, living room, kitchen, Milo's bedroom, bathroom, and bright blue/yellow/white visual identity.
+- The graphic includes illustrative dimensions (approximately 8 m × 6 m); these are concept values, not validated architectural measurements.
+- The image remains in the conversation and has not been uploaded as a binary asset to GitHub.
+- Next: review and refine room arrangement and continuity before treating the layout as locked.
