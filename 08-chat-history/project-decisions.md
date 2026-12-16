@@ -132,3 +132,11 @@ This file records project-relevant decisions and milestones, not a verbatim expo
 - These are setting proposals, not finalized location designs or maps.
 - Rules: dialogue-free global readability, clear visual cause-and-effect, comedy-led stories with mystery/adventure/friendship/emotion as supporting elements, Milo remains the lead, and recurring locations maintain continuity.
 - Next: define the town layout and design the first recurring location.
+
+
+## 2026-12-16 — Milo's house design direction approved
+- User approved the proposed direction for Milo's recurring home: modern, cute, slightly quirky.
+- Three core recognizable areas: living room, kitchen, and bedroom.
+- This approves the design direction only; exact floor plan, room colors, furniture, dimensions, and final visual reference remain pending.
+- Design requirements: clear staging for vertical 9:16, uncluttered backgrounds, consistent room layout across episodes, and open space for visual comedy.
+- Next: prepare a floor plan and matching room reference views for review.
