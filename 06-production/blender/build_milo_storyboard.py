@@ -1,7 +1,7 @@
 """
 Storyboard build: Milo — The Mirror's Delay (N13), v3.0.
 Blender-only render path; no Google Flow dependency.
-Creates a vertical 30-second MP4 and editable .blend project.
+Creates a vertical 35-second MP4 and editable .blend project.
 """
 import bpy, os, runpy, subprocess, shutil
 from mathutils import Vector
@@ -20,7 +20,7 @@ scene.render.resolution_x = 720
 scene.render.resolution_y = 1280
 scene.render.resolution_percentage = 100
 scene.render.fps = 30
-scene.frame_start, scene.frame_end = 1, 900
+scene.frame_start, scene.frame_end = 1, 1050
 scene.render.film_transparent = False
 
 def mat(name, color, rough=0.5, alpha=1.0):
@@ -98,7 +98,7 @@ area("Warm_Key",(2,-5,7),1300,5)
 area("Soft_Fill",(-4,-3,4),850,4)
 area("Rim_Light",(1,3,6),1100,3)
 
-# Storyboard timing: 0-8, 8-16, 16-24, 24-30 seconds.
+# Storyboard timing: 0-8, 8-16, 16-24, 24-35 seconds.
 # Keyframed pose beats are deliberately simple, editable blocking animation.
 def pose_key(rig, frame, bone, rot):
     p=rig.pose.bones.get(bone)
@@ -107,7 +107,7 @@ def pose_key(rig, frame, bone, rot):
         p.keyframe_insert(data_path="rotation_euler",frame=frame,group=bone)
 
 for rig in (original_rig,duplicate_rig):
-    for frame in (1,240,480,720,900):
+    for frame in (1,240,480,720,1050):
         rig.rotation_euler.z=0
         rig.keyframe_insert(data_path="rotation_euler",frame=frame)
     for bone in ("head","spine","arm.L","arm.R"):
@@ -120,7 +120,7 @@ for rig in (original_rig,duplicate_rig):
         pose_key(rig,660,bone,(0,0,radians(-22 if rig==original_rig else 22)))
         pose_key(rig,720,bone,(0,0,0))
         pose_key(rig,810,bone,(0,0,radians(10)))
-        pose_key(rig,900,bone,(0,0,0))
+        pose_key(rig,1050,bone,(0,0,0))
 
 # Keep both character actions on the authored storyboard timing.
 # Keep Blender's default Bezier interpolation for the authored keyframes.
