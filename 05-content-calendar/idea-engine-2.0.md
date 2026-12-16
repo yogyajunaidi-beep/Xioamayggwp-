@@ -226,3 +226,110 @@ Study patterns; never copy scripts, exact scenes, character designs, thumbnails,
 - This blueprint does not mean a live automated trend-monitoring system exists.
 - Next: build a competitor observation log and trend scan template, then generate a fresh original idea batch using this rubric.
 - The ten Idea Engine 2.0 concepts remain ideas only until production/publication is confirmed.
+
+
+---
+
+# Idea Engine 3.0 — Competitor Intelligence & New Idea Batch 01
+
+**Research date:** 2026-12-16  
+**Platforms observed:** YouTube public channels and Meta official guidance  
+**Purpose:** Learn creative patterns; do not copy protected expression. Public view totals are not retention data and do not prove Facebook performance.
+
+## Competitor observation database
+
+### Alan Becker
+- Official channel description explicitly describes stick figures living on a computer desktop, with no dialogue but humor and emotion.
+- Public channel listing shows both long-form story episodes and short pieces; recent indexed examples include "Animation vs. Sonic" (Dec 2026), "The Dark Age - Animator vs. Animation 14" (Nov 2026), and "Creeper Clan" (Aug 2026).
+- Pattern to study: consistent character identity, a recognizable world with rules, visual cause-and-effect, serialized story continuity, and wordless emotional clarity.
+- Milo application: build recurring supporting characters and a few repeatable locations; each Milo Reel should still work as a standalone story.
+- Do not copy stick designs, plots, exact scenes, or game/franchise integrations.
+
+### Zack D. Films
+- Official channel describes itself as a collection of interesting things. Public channel data shows a high-volume short-form catalog.
+- Recent indexed examples include curiosity/explanation-led titles such as "How The Hollow Mask Illusion Works" and "His Gumbo Routine That Led To A Rescue" (Dec 15, 2026), with reported durations around 35–37 seconds.
+- Pattern to study: a very clear question or unusual situation, concise visual explanation, and a quick payoff.
+- Milo application: make the first visual understandable instantly and let the viewer anticipate an answer.
+- Do not copy factual scripts, exact animation, titles, or signature presentation.
+
+### Pencilmation
+- Public channel tracking reports 47 Shorts among its latest 48 uploads in the sample from Jul–Dec 2026; median length in that sample was about 1:03. The sample's median lifetime views were about 1.08M as of Dec 15, but newer uploads had less time to accumulate views.
+- Recent titles include "Mario on the Loose", "Cheetah", "Fruit Bowl", "Corn Drama", and "Mosquito".
+- Pattern to study: familiar everyday subjects, physical comedy, escalation, character reactions, and clear visual punchlines.
+- Milo application: transform ordinary props and simple goals into escalating physical comedy.
+- Do not copy its characters, visual identity, plots, or branded character crossovers.
+
+### Platform-native guidance
+- Meta's official Reels creative lesson describes strong Reels as entertaining, digestible, and relatable, and frames attention as grab → maintain → reward. It recommends vertical 9:16 and keeping key content in the safe zone.
+- Meta's March 13, 2026 update says Facebook is prioritizing original content and reducing distribution of duplicative or low-value edits. Create original Milo animation and story assets; do not repost competitor footage.
+- Keep Instagram/YouTube competitor observations separate from Facebook page results. Public views do not reveal private retention, shares, or satisfaction.
+
+## Competitor learning summary
+1. Alan Becker → identity, world-building, recurring story continuity.
+2. Zack D. Films → curiosity-led opening and concise premise.
+3. Pencilmation → physical comedy, escalation, readable payoff.
+4. Meta Reels guidance → entertaining, digestible, relatable; grab, maintain, reward.
+5. Milo differentiation → 3D cinematic stickman comedy, three hair tufts, no dialogue, globally readable visual twists, Android-friendly production.
+
+## Sources
+- Alan Becker official channel: https://www.youtube.com/@alanbecker
+- Alan Becker channel/video listing: https://www.gridvids.com/alan-becker
+- Zack D. Films official channel: https://www.youtube.com/@zackdfilms
+- Zack D. Films recent public upload sample: https://www.youtube-drop.com/en/channel/zackdfilms/
+- Pencilmation official channel: https://www.youtube.com/@Pencilmation
+- Pencilmation recent upload sample: https://vidiq.com/youtube-stats/channel/@pencilmation/videos/
+- Meta, Apply creative best practices for Reels: https://www.facebook.com/business/learn/lessons/create-fb-ig-reels
+- Meta, Rewarding Original Creators on Facebook (Mar 13, 2026): https://about.fb.com/news/2026/03/rewarding-original-creators-on-facebook/
+
+Research limitations: third-party channel trackers may differ in update time and counting methods. Views are snapshots, not controlled comparisons. No private creator analytics are available. Re-scan sources before future batches.
+
+## New original idea bank — Batch 01 (30 concepts)
+
+These are original concept proposals, not validated trend winners, produced episodes, or predicted viral hits. They are designed to avoid repeating the ten Idea Engine 2.0 premises.
+
+| ID | Title | Visual hook | Story and payoff | Pillar | Score |
+|---|---|---|---|---|---:|
+| N01 | The Shadow Thief | Milo's shadow waves before he does. | He tries to catch it; the reveal is a second light source casting a second shadow. | Mystery/comedy | 91 |
+| N02 | The Elevator Button | Every button lights up at once. | Milo tries to stop the elevator; it opens onto the same floor, but everything is miniaturized. | Comedy | 89 |
+| N03 | The Sneezing Statue | A statue appears to sneeze. | Milo offers a tissue; a hidden bird inside the statue sneezes again, launching feathers everywhere. | Comedy | 90 |
+| N04 | The Self-Folding Laundry | A shirt folds itself. | Milo feeds in more laundry; the machine neatly folds Milo's own body-shaped outfit while he stands there confused. | Comedy | 92 |
+| N05 | The Door That Follows | A door appears in the middle of a wall. | Milo tries to walk away, but the door keeps appearing ahead; he discovers he's walking on a rotating stage. | Absurd comedy | 90 |
+| N06 | The Tiny Umbrella | A tiny umbrella opens above Milo. | He searches for its owner as rain begins; a giant plant above him is watering itself. | Comedy | 88 |
+| N07 | The Helpful Magnet | A magnet attracts every metal object. | Milo uses it to clean; finally the magnet pulls a hidden metal zipper on his own costume and pins him to the pile. | Slapstick | 91 |
+| N08 | The Endless Stair | Milo climbs stairs that never end. | He runs faster, then camera reveals the staircase is a tiny looping model on a table. | Visual twist | 90 |
+| N09 | The Invisible Queue | Milo waits behind an empty line. | He gets impatient; camera reveals everyone in the queue is invisible except their floating snacks. | Absurd comedy | 87 |
+| N10 | The Plant's Revenge | Milo trims one leaf. | The plant slowly grows back in the exact shape of Milo's hair tufts, then gently trims his hair in return. | Comedy | 89 |
+| N11 | The Remote Control Mix-Up | Milo presses pause and freezes. | He tests buttons; the remote controls the room's lighting and props, not Milo. | Comedy | 92 |
+| N12 | The Uncooperative Zipper | Milo cannot close a bag. | He pulls harder; the zipper runs around the bag and closes it from the outside around his hand. | Slapstick | 88 |
+| N13 | The Mirror's Delay | Milo's reflection moves one beat late. | He tries to sync with it; the mirror is actually a performer behind a glass panel copying him badly. | Mystery/comedy | 93 |
+| N14 | The Balloon Elevator | A balloon lifts a tiny object. | Milo ties on more balloons to lift himself; the balloons lift only his hat while he stays grounded. | Comedy | 90 |
+| N15 | The Stubborn Shopping Cart | A cart refuses to roll forward. | Milo pushes and pulls; it finally moves smoothly when he walks away, following him like a pet. | Comedy | 89 |
+| N16 | The Wrong Remote | Milo points a remote at a lamp. | The lamp changes color, then the whole room changes seasons; final reveal: he is controlling a miniature set. | Visual twist | 91 |
+| N17 | The Sticky Note Storm | One note sticks to Milo's hand. | He tries to remove it; each attempt adds more notes until they form a perfect paper costume. | Slapstick | 87 |
+| N18 | The Hungry Flowerpot | A flowerpot swallows a seed. | Milo feeds it water and soil; it grows a tiny flower shaped exactly like his head. | Friendship/comedy | 88 |
+| N19 | The Unbreakable Bubble | Milo blows a bubble that will not pop. | It grows around him and floats; a tiny pin approaches, but the bubble gently lands on a cactus and survives. | Absurd comedy | 90 |
+| N20 | The Sneaky Paintbrush | A paintbrush paints by itself. | Milo chases it; it paints a door on the wall, and Milo tries to walk through the drawing. | Visual comedy | 92 |
+| N21 | The Missing Puzzle Piece | Milo finds the last puzzle piece missing. | He searches everywhere; final reveal: the puzzle is complete because Milo himself is the missing silhouette. | Twist/emotion | 91 |
+| N22 | The Echo That Won't Stop | Milo claps once; three echoes clap back. | He tries to silence them; reveal: three tiny Milo lookalikes are hidden behind the wall. | Comedy | 89 |
+| N23 | The Overprotective Helmet | A helmet keeps ducking before Milo does. | Milo tries to wear it; it protects him from a harmless falling feather, then faints at a tiny spider. | Comedy | 88 |
+| N24 | The Borrowed Shadow | Milo's shadow is missing. | He follows another shadow; it returns carrying a tiny sun-shaped badge. | Mystery/comedy | 90 |
+| N25 | The Last Cookie | Milo sees one cookie and splits it carefully. | Each half splits again; he ends with many crumbs and shares the tiniest crumb with a tiny ant. | Friendship/comedy | 91 |
+| N26 | The Paper Airplane Pilot | A paper plane refuses to fly. | Milo adjusts it repeatedly; it finally flies perfectly, carrying a tiny note that says "Thanks" from a hidden child. | Friendship | 87 |
+| N27 | The Giant Button | Milo presses a giant red button. | Nothing happens; he walks away and the entire tiny room behind him transforms. | Mystery/twist | 90 |
+| N28 | The Sleepy Alarm Clock | An alarm clock snoozes itself. | Milo tries to wake it; the clock finally rings when Milo falls asleep standing up. | Comedy | 89 |
+| N29 | The Copycat Footprints | Footprints appear ahead of Milo. | He follows them; they turn around and lead back to his own shoes, which are secretly walking by themselves. | Mystery/comedy | 92 |
+| N30 | The Gift That Gives Back | Milo gives a tiny box to a friend. | The friend opens it and finds an even smaller box; inside is a tiny drawing of both of them together. | Friendship/emotion | 90 |
+
+### Shortlist for first development
+- N13 The Mirror's Delay — 93: strong readable visual anomaly and character acting.
+- N04 The Self-Folding Laundry — 92: everyday premise with clear escalation.
+- N11 The Remote Control Mix-Up — 92: simple prop, strong visual cause-and-effect.
+- N20 The Sneaky Paintbrush — 92: clear visual gag and easy-to-understand payoff.
+- N29 The Copycat Footprints — 92: curiosity-led visual mystery.
+
+Scores are internal editorial estimates using the Idea Engine 3.0 rubric. Before production, each shortlisted concept must pass the full originality, hook, and feasibility checks.
+
+## Status
+- Competitor database: initial snapshot complete.
+- New batch: 30 concepts proposed; not produced or published.
+- Next step: select one concept for five-hook testing and storyboard, then build a small first test batch.
