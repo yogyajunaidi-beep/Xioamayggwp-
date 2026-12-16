@@ -247,3 +247,9 @@ This file records project-relevant decisions and milestones, not a verbatim expo
 - Both Milos in N13 must use the exact approved v2.0 design; they differ only by position, action, expression, and timing.
 - The previous storyboard visual image remains a legacy visual and must be regenerated before it is used for production.
 - Files: `03-ai-prompts/master-character-prompt.md`, `03-ai-prompts/N13-THE-MIRRORS-DELAY-VIDEO-PROMPTS-v2.md`, `04-storyboards/N13-THE-MIRRORS-DELAY-STORYBOARD-v2.md`.
+
+
+## 2026-12-16 — Milo Master Character Sheet v2.0
+- Generated a visual master character sheet for the approved Milo v2.0 design.
+- The visual asset was uploaded and verified in Dropbox at `/Milo Stickman Stories/Assets/characters/milo-master-character-sheet-v2.png`.
+- GitHub manifest records the asset; GitHub binary upload remains pending.
