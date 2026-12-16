@@ -493,3 +493,33 @@ The user approved four recurring characters for the Milo Universe.
 3. Define relationship dynamics and boundaries (friend, rival, mystery ally).
 4. Create reference sheets and reusable asset prompts.
 5. Test readability in simple dialogue-free scenes before locking final designs.
+
+
+# Milo World — World Bible v1
+**Date:** 2026-12-16  
+**Status:** Core world concept approved; detailed locations and visual designs remain to be developed.
+
+## World premise
+Milo World is the main shared setting for Milo, Bimo, Kiko, and Luma: a modern fantasy town where ordinary places can lead to funny surprises, small mysteries, and visual adventures.
+
+## Proposed recurring locations
+1. Milo's home — everyday comedy and character moments.
+2. Town square and park — encounters, games, and public mishaps.
+3. Small shops and market — objects, misunderstandings, and visual gags.
+4. Workshop/laboratory — inventions, experiments, and Bimo-led complications.
+5. Secret corners and hidden rooms — mysteries, reveals, and Luma appearances.
+
+## World rules
+- Stories remain understandable without spoken dialogue.
+- Everyday situations may take a surprising or fantastical turn, but visual cause and effect must stay clear.
+- Comedy is primary; mystery, adventure, friendship, and emotion support it.
+- Milo remains the lead even when the ensemble appears.
+- Recurring locations should feel consistent across episodes.
+- Each episode should have a clear visual hook, escalation, payoff, and satisfying final image or loop.
+
+## Still to define
+- Town layout and geography.
+- Final designs and floor plans for recurring locations.
+- Rules and limits of fantasy elements.
+- Character homes and relationship details.
+- Reusable background, prop, lighting, and camera libraries.
