@@ -260,3 +260,10 @@ This file records project-relevant decisions and milestones, not a verbatim expo
 - Milo remains protagonist and audience anchor; Bimo is practical thinker/inventor; Kiko is playful catalyst; Luma is quiet clue-giver.
 - Defines pair dynamics, flexible four-character choreography, screen-time/story ownership, dialogue-free visual communication, continuity and safety checks.
 - GitHub file: `02-character/CHARACTER-INTERACTION-GUIDE-v1.md`.
+
+
+## 2026-12-16 — Milo World Bible v1.0
+- Created a world framework for Milo Stickman Stories.
+- Milo's House Concept 2 and the four-room interior direction remain user-approved.
+- Town Square/Park, Shops/Market Street, Bimo's Workshop, and Secret Corners/Hidden Places are proposed recurring locations, not approved canon yet.
+- GitHub file: `05-world/MILO-WORLD-BIBLE-v1.md`.
