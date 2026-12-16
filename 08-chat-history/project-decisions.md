@@ -148,3 +148,10 @@ This file records project-relevant decisions and milestones, not a verbatim expo
 - The graphic includes illustrative dimensions (approximately 8 m × 6 m); these are concept values, not validated architectural measurements.
 - The image remains in the conversation and has not been uploaded as a binary asset to GitHub.
 - Next: review and refine room arrangement and continuity before treating the layout as locked.
+
+
+## 2026-12-16 — Milo's House concept image 2 selected
+- User confirmed image 2 as the preferred house concept.
+- Continue using its blue-roof, white-wall, yellow-accent visual direction and four-room layout as the current reference.
+- Room dimensions remain illustrative; technical floor plan is not finalized.
+- Binary image asset has not been uploaded to GitHub.
