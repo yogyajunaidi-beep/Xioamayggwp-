@@ -193,3 +193,10 @@ Note: The attachments have a `.png` display filename, but their underlying file 
 - Written map bible committed: `05-world/MILO-WORLD-GEOGRAPHIC-MAP-v1.md`.
 - The map consolidates five user-approved locations. Spatial arrangement and fictional walking times are illustrative continuity guidance, not measured navigation data.
 - GitHub binary image upload remains pending.
+
+
+## N13 Production Storyboard v2.1 — 2026-12-16
+- Visual contact sheet uploaded and verified in Dropbox: `/Milo Stickman Stories/Assets/storyboards/n13-the-mirrors-delay-storyboard-v2.png` (2,448,416 bytes).
+- Production storyboard text committed: `04-storyboards/N13-THE-MIRRORS-DELAY-PRODUCTION-STORYBOARD-v2.1.md`.
+- Seven-shot story and exact timing remain canonical. The 12-panel visual sheet is a draft; costume/timing details require QA against Milo v2.0 and the locked shot list.
+- GitHub binary image upload remains pending.
