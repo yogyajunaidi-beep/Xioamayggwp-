@@ -523,3 +523,38 @@ Milo World is the main shared setting for Milo, Bimo, Kiko, and Luma: a modern f
 - Rules and limits of fantasy elements.
 - Character homes and relationship details.
 - Reusable background, prop, lighting, and camera libraries.
+
+
+# Milo World — Milo's House Location Bible v1
+**Date:** 2026-12-16  
+**Status:** Design direction approved; detailed floor plan and final visual reference pending.
+
+## Approved design direction
+Milo's house is a recurring anchor location in Milo World. The user approved a modern, cute, slightly quirky home with three recognizable core areas: living room, kitchen, and bedroom.
+
+## Design principles
+- Instantly recognizable in vertical 9:16 framing.
+- Simple, uncluttered layouts so Milo's actions and props remain the visual focus.
+- A consistent architectural language, color palette, lighting, and spatial arrangement across episodes.
+- Warm, friendly, playful atmosphere with a few distinctive visual details.
+- Practical staging: clear entrances, exits, sightlines, and enough open floor space for physical comedy.
+- No dialogue or text needed to understand the action.
+
+## Core areas
+### Living room
+Main gathering and slapstick area. Include a sofa, low table, and one memorable decorative detail. Keep open floor space in front of the sofa.
+
+### Kitchen
+Everyday object-comedy area. Include a compact counter, refrigerator, sink, and a clear work surface. Props should be easy to identify at phone size.
+
+### Milo's bedroom
+Quiet character-moment area. Include a bed, bedside table, and a simple storage area. Keep the background uncluttered and maintain a consistent camera-friendly layout.
+
+## Continuity rules
+- Treat the house as the same location from episode to episode.
+- Keep doors, windows, furniture placement, room proportions, and key colors consistent.
+- Reuse the same environment reference when generating AI shots.
+- Do not finalize exact colors, dimensions, floor plan, or furniture designs until a reference layout is approved.
+
+## Next production step
+Create a simple top-down floor plan and three matching room reference views (living room, kitchen, bedroom), then lock the visual design after user review.
