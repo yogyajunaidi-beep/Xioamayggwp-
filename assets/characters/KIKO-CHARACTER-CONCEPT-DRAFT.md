@@ -1,6 +1,6 @@
 # Kiko — Character Concept Draft v1.0
 
-**Status:** Draft for user review; not approved as canon.  
+**Status:** Superseded by approved Kiko Character Bible v1.0 (user approval: 2026-12-16).  
 **Created:** 2026-12-16  
 **Visual draft:** Dropbox `/Milo Stickman Stories/Assets/characters/kiko-character-concept-draft-v1.png`.
 
@@ -38,5 +38,5 @@ These are new proposals, not previously locked character facts. They may be chan
 4. Preserve the project's permanent originality and rights policy.
 5. Do not imitate recognizable third-party character designs.
 
-## Open decision
-User review required: approve the visual concept, request revisions, or reject it.
+## Approval outcome
+User approved the visual concept on 2026-12-16. The official character bible is `assets/characters/KIKO-CHARACTER-BIBLE.md`.
