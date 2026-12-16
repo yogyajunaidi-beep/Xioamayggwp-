@@ -35,3 +35,16 @@ Any image, video, audio, document, editable project, or other file explicitly ap
 - `audio/sfx/` — approved sound effects.
 - `project-files/` — editable source project files.
 - `documents/` — supporting documents and production paperwork.
+
+
+## Newly received image files — 2026-12-16
+The following four original image attachments were received in the conversation and classified for the asset library. **Their binary uploads to GitHub are still pending**; do not treat these entries as uploaded files.
+
+| Asset ID | Received file | Intended GitHub path | Classification | Status |
+|---|---|---|---|---|
+| CHAR-007 | `1000443086.png` | `characters/milo-n13-mirror-delay-reference.webp` | Milo visual consistency / N13 twin reference board | Received in chat; binary upload pending |
+| STORY-002 | `1000443085.png` | `storyboards/n13-the-mirrors-delay-storyboard.webp` | N13 seven-shot storyboard | Received in chat; binary upload pending |
+| LOC-004 | `1000443088.png` | `locations/milo-house/house-concept-2-interior-approved.webp` | Selected House Concept 2 with floor plan and room interiors | Received in chat; binary upload pending |
+| CHAR-008 | `1000443087.png` | `characters/bimo-character-bible-v1.webp` | Bimo character bible visual sheet | Received in chat; binary upload pending |
+
+Note: The attachments have a `.png` display filename, but their underlying file signatures indicate WebP image data. The intended repository filenames therefore use `.webp` to match the actual format. Rename only during a verified binary upload; preserve the originals in the conversation.
