@@ -582,3 +582,10 @@ Create a simple top-down floor plan and three matching room reference views (liv
 
 ### Next step
 Review the visual concept, then lock the top-down room arrangement and create separate consistent room reference images.
+
+
+### User selection — House concept image 2
+- On 2026-12-16, the user explicitly selected concept image 2 as the preferred visual direction for Milo's house.
+- Use image 2 as the current visual reference for further development: blue roof, white walls, yellow accents, warm wood, green landscaping, compact single-storey layout, and labeled living room, kitchen, Milo's bedroom, and bathroom.
+- Selection confirms the preferred concept image only; it does not validate the illustrative measurements or finalize a technical floor plan.
+- The image remains in the conversation and has not been uploaded as a binary asset to GitHub.
