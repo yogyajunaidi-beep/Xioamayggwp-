@@ -128,3 +128,9 @@ Note: The attachments have a `.png` display filename, but their underlying file 
 - Written guide created: `02-character/CHARACTER-INTERACTION-GUIDE-v1.md`.
 - Defines ensemble roles, pair dynamics, group choreography, screen-time principles, dialogue-free visual communication, continuity, and production checklist.
 - Status: reusable production guideline; scene-specific choreography remains episode-dependent.
+
+
+## Milo World Bible v1.0 — 2026-12-16
+- Created `05-world/MILO-WORLD-BIBLE-v1.md` with the approved Milo's House direction and proposed recurring locations.
+- Milo's House Concept 2 and interior direction remain user-approved.
+- Town Square/Park, Shops/Market Street, Bimo's Workshop, and Secret Corners/Hidden Places are proposals only; visual designs await user approval.
