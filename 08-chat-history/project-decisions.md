@@ -209,3 +209,13 @@ This file records project-relevant decisions and milestones, not a verbatim expo
 - Do not force every movement into every scene; choose based on story purpose and combine styles only when transitions are motivated.
 - Written production guide: `assets/characters/BIMO-EXPRESSION-ACTION-GUIDE.md`.
 - Visual v2 guide stored in Dropbox at `/Milo Stickman Stories/Assets/characters/bimo-signature-movement-guide-v2.png`.
+
+
+## 2026-12-16 — Kiko character design approved
+- User approved the Kiko concept as the official character design and requested the Character Bible.
+- Official design: agile purple-and-cream creature, large alert eyes, pointed ears, inventor goggles with cyan lenses, red scarf, striped tail, and brown crossbody satchel with yellow lightning-bolt emblem.
+- Personality/role: mischievous, quick, full of ideas, clever, creative, enjoys challenges; friend of Milo and Bimo who often triggers lovable comic chaos.
+- Visual bible and written Character Bible v1.0 completed.
+- GitHub text: `assets/characters/KIKO-CHARACTER-BIBLE.md`.
+- Dropbox visual: `/Milo Stickman Stories/Assets/characters/kiko-character-bible-v1.png`.
+- GitHub image binary is still pending.
