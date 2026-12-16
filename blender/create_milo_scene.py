@@ -171,12 +171,12 @@ area_light("Light | rim", (1,3,6), 1000, 3.0, (1.0,1.0,1.0))
 # A small friendly head-bob and root bounce, with interpolation.
 scene=bpy.context.scene
 scene.frame_start=1
-scene.frame_end=120
-scene.render.fps=24
-for frame, z in ((1,0.0),(30,0.08),(60,0.0),(90,0.08),(120,0.0)):
+scene.frame_end=150
+scene.render.fps=30
+for frame, z in ((1,0.0),(38,0.08),(75,0.0),(113,0.08),(150,0.0)):
     root.location.z=z
     root.keyframe_insert(data_path="location", frame=frame, index=2)
-for frame, angle in ((1,0.0),(30,math.radians(2)),(60,0.0),(90,math.radians(-2)),(120,0.0)):
+for frame, angle in ((1,0.0),(38,math.radians(2)),(75,0.0),(113,math.radians(-2)),(150,0.0)):
     root.rotation_euler[1]=angle
     root.keyframe_insert(data_path="rotation_euler", frame=frame, index=1)
 
