@@ -1,0 +1,39 @@
+name: Build Milo Blender Draft
+
+on:
+  push:
+    paths:
+      - "06-production/blender/**"
+      - ".github/workflows/build-milo-blender.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install Blender
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y blender
+
+      - name: Build Milo model, rig, blend file and preview
+        run: |
+          mkdir -p build
+          blender --background --python 06-production/blender/build_milo_headless.py
+
+      - name: Upload Blender outputs
+        uses: actions/upload-artifact@v4
+        with:
+          name: milo-v2-blender-build
+          path: |
+            build/milo_v2_procedural_draft.blend
+            build/milo_v2_preview.png
+          if-no-files-found: error
+          retention-days: 14
