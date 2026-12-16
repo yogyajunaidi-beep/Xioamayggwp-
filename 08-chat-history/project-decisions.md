@@ -219,3 +219,13 @@ This file records project-relevant decisions and milestones, not a verbatim expo
 - GitHub text: `assets/characters/KIKO-CHARACTER-BIBLE.md`.
 - Dropbox visual: `/Milo Stickman Stories/Assets/characters/kiko-character-bible-v1.png`.
 - GitHub image binary is still pending.
+
+
+## 2026-12-16 — Luma character design approved
+- User approved the Luma concept as the official character design and requested the Character Bible.
+- Official design: soft lavender/purple luminous creature, large expressive eyes, pointed ears, crescent-moon forehead symbol, dark blue scarf/capelet with gold star clasp, glowing curled tail, gentle cyan/lavender light accents.
+- Personality/role: quiet, clever, mysterious, kind-hearted, compassionate; friend, guide, clue-giver, and keeper of story balance.
+- Visual bible and written Character Bible v1.0 completed.
+- GitHub text: `assets/characters/LUMA-CHARACTER-BIBLE.md`.
+- Dropbox visual: `/Milo Stickman Stories/Assets/characters/luma-character-bible-v1.png`.
+- GitHub image binary remains pending.
