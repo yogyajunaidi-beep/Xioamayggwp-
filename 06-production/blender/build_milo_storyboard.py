@@ -1,7 +1,7 @@
 """
 Storyboard build: Milo — The Mirror's Delay (N13), v3.0.
 Blender-only render path; no Google Flow dependency.
-Creates a vertical 35-second MP4 and editable .blend project.
+Creates a vertical 30-second MP4 and editable .blend project.
 """
 import bpy, os, runpy, subprocess, shutil
 from mathutils import Vector
@@ -20,7 +20,7 @@ scene.render.resolution_x = 720
 scene.render.resolution_y = 1280
 scene.render.resolution_percentage = 100
 scene.render.fps = 30
-scene.frame_start, scene.frame_end = 1, 1050
+scene.frame_start, scene.frame_end = 1, 900
 scene.render.film_transparent = False
 
 def mat(name, color, rough=0.5, alpha=1.0):
